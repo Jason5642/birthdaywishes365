@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #faf8f5;
+  --bg-card: #ffffff;
+  --text-main: #1c1917;
+  --text-muted: #57534e;
+  --accent: #c2410c;
+  --accent-soft: #ffedd5;
+  --border-subtle: #e7e5e4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.font-serif-editorial {
+  font-family: Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@keyframes flicker {
+  0%, 100% {
+    transform: scaleY(1) rotate(-2deg);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scaleY(1.12) rotate(2deg);
+    opacity: 1;
+  }
+}
+
+.animate-flicker {
+  animation: flicker 0.55s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-20px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(320px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animate-confetti {
+  animation: confetti-fall 2.6s ease-out forwards;
+}
+
+@keyframes bulb-glow {
+  0%, 100% {
+    opacity: 0.78;
+    filter: drop-shadow(0 0 4px currentColor);
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 10px currentColor);
+  }
+}
+
+.animate-bulb {
+  animation: bulb-glow 2.2s ease-in-out infinite;
+}
+
+.party-sky {
+  background: radial-gradient(circle at 20% 20%, #1e294b 0%, #0f172a 55%, #090d1a 100%);
+}
+
+@keyframes golden-pulse {
+  0%, 100% {
+    box-shadow: 0 0 22px rgba(251, 191, 36, 0.35), inset 0 0 18px rgba(251, 191, 36, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 38px rgba(251, 191, 36, 0.65), inset 0 0 28px rgba(251, 191, 36, 0.28);
+  }
+}
+
+.preview-golden {
+  animation: golden-pulse 2.2s ease-in-out infinite;
+  border-color: #fbbf24 !important;
+}
+
+@keyframes neon-pulse {
+  0%, 100% {
+    box-shadow: 0 0 22px rgba(56, 189, 248, 0.4), inset 0 0 18px rgba(168, 85, 247, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 38px rgba(236, 72, 153, 0.55), inset 0 0 28px rgba(56, 189, 248, 0.25);
+  }
+}
+
+.preview-neon {
+  animation: neon-pulse 2.4s ease-in-out infinite;
+  border-color: #38bdf8 !important;
+}
+
+@keyframes fireworks-pulse {
+  0%, 100% {
+    box-shadow: 0 0 24px rgba(249, 115, 22, 0.4), inset 0 0 18px rgba(234, 179, 8, 0.18);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(244, 63, 94, 0.6), inset 0 0 28px rgba(249, 115, 22, 0.28);
+  }
+}
+
+.preview-fireworks {
+  animation: fireworks-pulse 2s ease-in-out infinite;
+  border-color: #fb7185 !important;
+}
