@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -95,6 +96,13 @@ export default function RootLayout({
             </div>
           </div>
         </footer>
+
+        <Script
+          src="https://www.pvuv.ai/f.js"
+          data-site="BBopefzu"
+          data-api="https://in.pvuv.ai"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
