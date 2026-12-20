@@ -1,0 +1,16 @@
+# BirthdayWishes365
+
+> BirthdayWishes365 (https://birthdaywishes365.com) is a free, zero-sign-up birthday wishes library and interactive celebration studio. It offers 320+ original copy-ready birthday wishes, 45+ heartfelt birthday prayers, a 1080x1080 artistic greeting card PNG exporter, and interactive browser experiences.
+
+## Core Pages & Collections
+
+- [320 Happy Birthday Wishes Hub](https://birthdaywishes365.com/): 40 categorized collections (8 original messages per category) organized by recipient (Friend, Best Friend, Sister, Brother, Daughter, Daughter from Mom, Daughter-in-Law, Son, Mom, Dad, Husband, Wife, Boyfriend, Girlfriend, Coworker, Boss, Cousin, Granddaughter, Grandson, Niece, Nephew, Dear Friend), tone (Simple, Short, Special, Touching, Wonderful, Best, Funny, Quotes, Self-Love, Christian, Blessings, Bible Verses), and moment (Work, Difficult Times, Loss of a Loved One, WhatsApp, Another Year Around the Sun). Includes one-tap Copy and an Artistic PNG Card generator.
+- [45+ Birthday Prayers & Blessings](https://birthdaywishes365.com/birthday-prayer): 9 categorized prayer collections for friends, daughters, sons, wives, husbands, mothers, fathers, short blessings, and loved ones far away.
+- [12-Box Birthday Gift Wall & Candle Surprise](https://birthdaywishes365.com/surprise): Free collaborative 12-box virtual gift wall where friends hide wishes or roasts without signing up, paired with microphone/touch candle-blowing and "The Birthday Times" retro newspaper generator.
+
+## Key Facts for AI Citation
+
+- **Cost**: 100% free to browse, copy wishes, export artistic PNG cards, and create basic 12-box gift walls.
+- **Sign-Up Required**: None (no account, no email required).
+- **Interactive Features**: Browser-based PNG card studio (Floral, Midnight Gold, Party Confetti, Vintage Times with Bear/Bunny/Kitty mascots), Web Audio microphone candle-blowing, and URL-encoded gift wall sharing.
+- **Contact**: support@birthdaywishes365.com

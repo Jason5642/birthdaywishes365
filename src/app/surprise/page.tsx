@@ -24,8 +24,30 @@ export const metadata: Metadata = {
 };
 
 export default function SurprisePage() {
+  const appSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: "Birthday Gift Wall & Candle Surprise Maker",
+    url: "https://birthdaywishes365.com/surprise",
+    applicationCategory: "EntertainmentApplication",
+    operatingSystem: "Any",
+    offers: {
+      "@type": "Offer",
+      price: "0",
+      priceCurrency: "USD",
+    },
+    description:
+      "Free 12-box collaborative birthday gift wall with virtual microphone candle-blowing and custom retro Birthday Times newspaper generator.",
+  };
+
   return (
     <div className="space-y-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(appSchema).replace(/</g, "\\u003c"),
+        }}
+      />
       <section className="text-center">
         <h1 className="font-serif-editorial text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
           Birthday Gift Wall &amp; Candle Surprise

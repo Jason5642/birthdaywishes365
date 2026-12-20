@@ -29,9 +29,24 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "BirthdayWishes365",
+    url: "https://birthdaywishes365.com",
+    description:
+      "320+ original happy birthday wishes, 45+ birthday prayers, free artistic PNG card maker, and interactive 12-box birthday gift wall.",
+  };
+
   return (
     <html lang="en">
       <body className="min-h-screen bg-[#f7f2ea] antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema).replace(/</g, "\\u003c"),
+          }}
+        />
         <header className="sticky top-0 z-40 border-b border-slate-800 bg-[#0b132b]/95 text-slate-100 backdrop-blur-xs">
           <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
             <Link
