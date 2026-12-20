@@ -71,7 +71,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Brother",
     intro:
-      "Looking for genuine brother birthday wishes? These messages balance appreciation, humor, and pride for the guy who always has your back.",
+      "Looking for genuine brother birthday messages? These messages balance appreciation, humor, and pride for the guy who always has your back.",
     wishes: [
       "Proud of the person you have become and grateful to call you my brother. Wishing you a strong, successful year ahead!",
       "May your day be packed with good food, zero responsibilities, and plenty of reasons to celebrate.",
@@ -88,7 +88,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Daughter",
     intro:
-      "Express how proud you are with heartfelt daughter birthday wishes that remind her how deeply loved and capable she is.",
+      "Express how proud you are with heartfelt daughter birthday messages that remind her how deeply loved and capable she is.",
     wishes: [
       "Watching you grow into your own kind, courageous self is the greatest privilege of our lives. Have a luminous year ahead!",
       "May you always trust your voice, chase what lights you up, and know you are endlessly loved.",
@@ -105,7 +105,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Son",
     intro:
-      "Share encouraging son birthday wishes that celebrate his character, resilience, and everything exciting waiting in his next year.",
+      "Share encouraging son birthday messages that celebrate his character, resilience, and everything exciting waiting in his next year.",
     wishes: [
       "Seeing the integrity and kindness you carry into the world fills us with pride every single day. Enjoy your celebration!",
       "May this year bring you steady confidence, rewarding challenges, and moments of pure joy.",
@@ -122,7 +122,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for Mom",
     intro:
-      "Honor her warmth and sacrifice with touching mom birthday wishes that put her comfort and happiness first today.",
+      "Honor her warmth and sacrifice with touching mom birthday messages that put her comfort and happiness first today.",
     wishes: [
       "Thank you for being the steady heart of our family and turning every house into a home. Enjoy being pampered today, Mom!",
       "Wishing the woman who gives so endlessly a day of pure rest, laughter, and zero to-do lists.",
@@ -139,7 +139,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for Dad",
     intro:
-      "Send appreciative dad birthday wishes that thank him for his steady guidance, humor, and quiet strength.",
+      "Send appreciative dad birthday messages that thank him for his steady guidance, humor, and quiet strength.",
     wishes: [
       "Thank you for teaching me how to work hard, stay calm, and keep my sense of humor. Have a great celebration, Dad!",
       "Wishing the man who always knows how to fix everything a day with zero projects and maximum relaxation.",
@@ -156,7 +156,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Husband",
     intro:
-      "Celebrate your partner in life with romantic and sincere husband birthday wishes tailored for the man you chose.",
+      "Celebrate your partner in life with romantic and sincere husband birthday messages tailored for the man you chose.",
     wishes: [
       "Every year with you feels richer, steadier, and sweeter than the last. Wishing my favorite person the happiest celebration!",
       "Thank you for being my safe place, my biggest supporter, and the person who still makes me laugh every day.",
@@ -173,7 +173,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Wife",
     intro:
-      "Make her feel cherished with thoughtful wife birthday wishes that celebrate her grace, warmth, and partnership.",
+      "Make her feel cherished with thoughtful wife birthday messages that celebrate her grace, warmth, and partnership.",
     wishes: [
       "You bring beauty, laughter, and calm into every room you enter. Wishing my wonderful wife a day as lovely as you are!",
       "Thank you for making our life together feel like my favorite place to be. May this year fulfill your sweetest hopes.",
@@ -190,7 +190,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Boyfriend",
     intro:
-      "Pick sweet or playful boyfriend birthday wishes that let him know how much you adore having him in your life.",
+      "Pick sweet or playful boyfriend birthday messages that let him know how much you adore having him in your life.",
     wishes: [
       "Life got noticeably brighter the day you walked into it. Wishing my favorite guy an unforgettable celebration!",
       "Thanks for the endless laughs, warm hugs, and making even grocery runs feel fun. Hope your day is amazing!",
@@ -207,7 +207,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Girlfriend",
     intro:
-      "Delight her with romantic girlfriend birthday wishes that highlight her smile, warmth, and the memories you share.",
+      "Delight her with romantic girlfriend birthday messages that highlight her smile, warmth, and the memories you share.",
     wishes: [
       "You have a way of turning ordinary afternoons into my favorite memories. Wishing my amazing girlfriend the sweetest day!",
       "May your year ahead be filled with soft mornings, exciting adventures, and everything that makes you smile.",
@@ -224,7 +224,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Coworker",
     intro:
-      "Keep things warm and professional with coworker birthday wishes that brighten Slack channels, team chats, and office notes.",
+      "Keep things warm and professional with coworker birthday messages that brighten Slack channels, team chats, and office notes.",
     wishes: [
       "Wishing you a fantastic celebration and a year ahead filled with smooth projects, great coffee, and zero last-minute meetings!",
       "Working alongside someone as dependable and upbeat as you makes every week better. Enjoy your special day!",
@@ -241,7 +241,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Boss",
     intro:
-      "Strike the right respectful tone with polished boss birthday wishes that appreciate their leadership and mentorship.",
+      "Strike the right respectful tone with polished boss birthday messages that appreciate their leadership and mentorship.",
     wishes: [
       "Wishing you a wonderful celebration and a year ahead filled with continued success, good health, and well-earned rest.",
       "Thank you for your steady leadership, clear vision, and the supportive environment you build for our team every day.",
@@ -258,7 +258,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Cousin",
     intro:
-      "Celebrate your built-in childhood friend with fun and warm cousin birthday wishes for family chats or texts.",
+      "Celebrate your built-in childhood friend with fun and warm cousin birthday messages for family chats or texts.",
     wishes: [
       "Growing up with a cousin like you meant never running out of trouble or laughs. Have an awesome celebration!",
       "Wishing my favorite cousin a year packed with travel, good health, and every success you are chasing.",
@@ -275,7 +275,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Granddaughter",
     intro:
-      "Send tender granddaughter birthday wishes filled with pride, warmth, and blessings for her bright future.",
+      "Send tender granddaughter birthday messages filled with pride, warmth, and blessings for her bright future.",
     wishes: [
       "You fill our lives with so much laughter and pride, sweetheart. Wishing our dear granddaughter a magical celebration!",
       "May your curiosity stay bright, your heart stay kind, and your year ahead be full of sweet adventures.",
@@ -292,7 +292,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Grandson",
     intro:
-      "Share proud grandson birthday wishes that encourage his curiosity, kindness, and big dreams for the year ahead.",
+      "Share proud grandson birthday messages that encourage his curiosity, kindness, and big dreams for the year ahead.",
     wishes: [
       "Watching you grow into such a smart, kind-hearted young man is our greatest joy. Have a fantastic celebration!",
       "May your year ahead be full of fun adventures, great friendships, and moments that make you proud.",
@@ -309,7 +309,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Niece",
     intro:
-      "Brighten her day with cheerful niece birthday wishes that celebrate her unique personality and spirit.",
+      "Brighten her day with cheerful niece birthday messages that celebrate her unique personality and spirit.",
     wishes: [
       "Wishing the sweetest, brightest niece a day packed with laughter, sparkles, and all her favorite things!",
       "You bring so much joy and creativity into our family. May this year be your most exciting one yet!",
@@ -326,7 +326,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Daughter from Mom",
     intro:
-      "Share tender birthday wishes for a daughter from mom that celebrate every season you have walked together.",
+      "Share tender birthday messages for a daughter from mom that celebrate every season you have walked together.",
     wishes: [
       "From your very first breath to the remarkable woman you are today, being your mom is my greatest honor.",
       "No matter how old you grow, you will always be the sweet little girl who changed my world forever. Have a radiant day!",
@@ -343,7 +343,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Daughter-in-Law",
     intro:
-      "Welcome her warmth into the family with thoughtful birthday wishes for a daughter-in-law that feel genuine and appreciative.",
+      "Welcome her warmth into the family with thoughtful birthday messages for a daughter-in-law that feel genuine and appreciative.",
     wishes: [
       "We gained so much more than a daughter-in-law when you joined our family—we gained a true blessing. Have a wonderful day!",
       "Thank you for the love, patience, and warmth you bring into our family every single year. Wishing you endless joy!",
@@ -360,7 +360,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Dear Friend",
     intro:
-      "Send sincere birthday wishes for a dear friend when you want to honor years of trust, kindness, and steady companionship.",
+      "Send sincere birthday messages for a dear friend when you want to honor years of trust, kindness, and steady companionship.",
     wishes: [
       "To a dear friend who brings calm and clarity wherever they go—wishing you a peaceful and joy-filled year ahead.",
       "Good friends are rare, and a dear friend like you is a lifelong treasure. May today bring you endless reasons to smile!",
@@ -377,7 +377,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Nephew",
     intro:
-      "Send upbeat nephew birthday wishes that cheer on his energy, humor, and everything ahead of him.",
+      "Send upbeat nephew birthday messages that cheer on his energy, humor, and everything ahead of him.",
     wishes: [
       "Wishing my awesome nephew a day packed with fun, great food, and zero homework!",
       "You always know how to make everyone around you laugh. Hope your celebration is twice as fun as you are!",
@@ -396,7 +396,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Simple Birthday Wishes",
     intro:
-      "Sometimes less is more—these simple birthday wishes deliver genuine warmth in a clean, effortless sentence.",
+      "Sometimes less is more—these simple birthday messages deliver genuine warmth in a clean, effortless sentence.",
     wishes: [
       "Wishing you a calm, joyful day and a healthy, rewarding year ahead.",
       "Hope today brings you simple pleasures, good company, and plenty of smiles.",
@@ -413,7 +413,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Short Birthday Wishes",
     intro:
-      "Need punchy short birthday wishes for a quick text, caption, or gift tag? Copy any of these concise lines.",
+      "Need punchy short birthday messages for a quick text, caption, or gift tag? Copy any of these concise lines.",
     wishes: [
       "Cheers to another bright year around the sun!",
       "Wishing you health, joy, and cake today!",
@@ -430,7 +430,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Special Birthday Wishes",
     intro:
-      "When someone truly stands out, send special birthday wishes that feel memorable, personal, and deeply appreciative.",
+      "When someone truly stands out, send special birthday messages that feel memorable, personal, and deeply appreciative.",
     wishes: [
       "Rare people like you make the world feel warmer just by being in it. Wishing you an extraordinary year ahead!",
       "May this milestone remind you how many lives you have quietly brightened along the way.",
@@ -447,7 +447,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Touching Birthday Wishes for a Best Friend",
     intro:
-      "Go deeper than casual banter with touching birthday wishes for a best friend that express real gratitude for their presence.",
+      "Go deeper than casual banter with touching birthday messages for a best friend that express real gratitude for their presence.",
     wishes: [
       "You have stood beside me through seasons I never could have navigated alone. I am forever grateful for your heart.",
       "No matter how much time passes or how life shifts, having you as my best friend remains one of my truest blessings.",
@@ -464,7 +464,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Wonderful Birthday Wishes",
     intro:
-      "Brighten anyone's morning with uplifting and wonderful birthday wishes designed to spread instant optimism.",
+      "Brighten anyone's morning with uplifting and wonderful birthday messages designed to spread instant optimism.",
     wishes: [
       "Wishing you a truly wonderful celebration filled with sunshine, laughter, and sweet surprises!",
       "May the year ahead unfold with wonderful opportunities, kind people, and peaceful evenings.",
@@ -481,7 +481,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Best Birthday Wishes",
     intro:
-      "Looking for the best birthday wishes that work anywhere? These versatile, heartfelt lines never miss the mark.",
+      "Looking for the best birthday messages that work anywhere? These versatile, heartfelt lines never miss the mark.",
     wishes: [
       "Wishing you the very best of health, peace, and success as you step into a brand-new year of life!",
       "May today bring you closer to the people you love and the dreams you have been building.",
@@ -498,7 +498,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Funny Birthday Wishes",
     intro:
-      "Bring a real laugh with funny birthday wishes that poke gentle fun at getting older without crossing the line.",
+      "Bring a real laugh with funny birthday messages that poke gentle fun at getting older without crossing the line.",
     wishes: [
       "Congratulations on surviving another year without needing a manual! Celebrate before your knees start predicting the weather.",
       "You are not getting older—you are just increasing in vintage value and selective hearing.",
@@ -515,7 +515,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Birthday Wishes Quotes",
     intro:
-      "Share poetic and thoughtful birthday wishes quotes that read like keepsake lines for a journal, toast, or caption.",
+      "Share poetic and thoughtful birthday messages quotes that read like keepsake lines for a journal, toast, or caption.",
     wishes: [
       "Count your life by smiles, not tears; count your age by friends, not years.",
       "Every year is a blank page—write a story this time that makes you proud to read aloud.",
@@ -532,7 +532,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Birthday Wishes for Me",
     intro:
-      "Celebrating your own milestone? Use these self-love birthday wishes for me as social captions or personal affirmations.",
+      "Celebrating your own milestone? Use these self-love birthday messages for me as social captions or personal affirmations.",
     wishes: [
       "Grateful for another year of growth, hard-won lessons, and the peace I have built for myself. Cheers to me!",
       "Stepping into a new age with clearer boundaries, softer mornings, and bigger dreams than ever.",
@@ -549,7 +549,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Christian Birthday Wishes",
     intro:
-      "Encourage someone's faith with uplifting Christian birthday wishes rooted in grace, gratitude, and God's guidance.",
+      "Encourage someone's faith with uplifting Christian birthday messages rooted in grace, gratitude, and God's guidance.",
     wishes: [
       "May God's grace guide every step of your new year and fill your heart with lasting peace.",
       "Thanking God today for the gift of your life and the kindness you share with everyone around you.",
@@ -566,7 +566,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Birthday Wishes and Blessings",
     intro:
-      "Combine warm celebration with spiritual peace using these thoughtful birthday wishes and blessings for any loved one.",
+      "Combine warm celebration with spiritual peace using these thoughtful birthday messages and blessings for any loved one.",
     wishes: [
       "May blessings of health, harmony, and abundance follow you into every room you enter this year.",
       "Wishing you a blessed celebration surrounded by love, laughter, and the quiet comfort of peace.",
@@ -583,7 +583,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Birthday Wishes and Blessings for a Friend",
     intro:
-      "Send meaningful birthday wishes and blessings for a friend when you want to wrap friendship in sincere prayerful hope. You can also explore dedicated blessings on our prayer collection.",
+      "Send meaningful birthday messages and blessings for a friend when you want to wrap friendship in sincere prayerful hope. You can also explore dedicated blessings on our prayer collection.",
     linkToPrayer: true,
     wishes: [
       "May God bless our friendship with many more years of laughter, honesty, and shared grace.",
@@ -601,7 +601,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Birthday Wishes Bible Verses",
     intro:
-      "Pair your message with timeless scripture using these comforting birthday wishes Bible verses for cards, texts, and family notes.",
+      "Pair your message with timeless scripture using these comforting birthday messages Bible verses for cards, texts, and family notes.",
     wishes: [
       "\"The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you.\" — Numbers 6:24-25",
       "\"This is the day that the Lord has made; let us rejoice and be glad in it.\" — Psalm 118:24",
@@ -620,7 +620,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "scenario",
     title: "Birthday Wishes at Work",
     intro:
-      "Appropriate, friendly, and quick—these birthday wishes at work fit team Slack channels, group emails, and office chats.",
+      "Appropriate, friendly, and quick—these birthday messages at work fit team Slack channels, group emails, and office chats.",
     wishes: [
       "Wishing you a great celebration today and a productive, stress-free year ahead!",
       "So glad to have you on the team—hope you enjoy some well-earned cake and relaxation tonight.",
@@ -637,7 +637,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "scenario",
     title: "Birthday Wishes During Difficult Times",
     intro:
-      "When someone is going through illness, burnout, or hardship, gentle birthday wishes during difficult times offer comfort without toxic positivity.",
+      "When someone is going through illness, burnout, or hardship, gentle birthday messages during difficult times offer comfort without toxic positivity.",
     wishes: [
       "I know this season has been heavy, so today I am simply wishing you gentle moments, comfort, and rest.",
       "You do not have to force a big smile today—just know you are deeply loved and never walking alone.",
@@ -654,7 +654,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "scenario",
     title: "Birthday Wishes After Loss of a Loved One",
     intro:
-      "Navigating a first celebration after grief takes tenderness—these birthday wishes after loss of a loved one honor both sorrow and love.",
+      "Navigating a first celebration after grief takes tenderness—these birthday messages after loss of a loved one honor both sorrow and love.",
     wishes: [
       "I know today feels bittersweet without them here. Holding you extra close in my thoughts and wishing you gentle comfort.",
       "May you feel surrounded by love today and comforted by the sweetest memories you hold in your heart.",
@@ -671,7 +671,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "scenario",
     title: "Birthday Wishes for WhatsApp",
     intro:
-      "Formatted to look crisp in chat bubbles—send these birthday wishes for WhatsApp with a single tap.",
+      "Formatted to look crisp in chat bubbles—send these birthday messages for WhatsApp with a single tap.",
     wishes: [
       "🎉 Wishing you a super joyful celebration today! May your year ahead be packed with good health, laughs, and big wins.",
       "🥳 Another year brighter! Hope your phone blows up with love today and your cake tastes amazing.",
@@ -688,7 +688,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "scenario",
     title: "Birthday Wishes for Another Year Around the Sun",
     intro:
-      "Poetic and modern—these birthday wishes for another year around the sun fit captions, toasts, and milestone reflections.",
+      "Poetic and modern—these birthday messages for another year around the sun fit captions, toasts, and milestone reflections.",
     wishes: [
       "Cheers to another trip around the sun—may this orbit bring you warmer light and calmer skies!",
       "Celebrating another year around the sun with gratitude for the paths you walked and excitement for what comes next.",

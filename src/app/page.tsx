@@ -135,10 +135,10 @@ export default function HomePage() {
               Birthday Wishes — 320 Happy Birthday Wishes to Copy
             </h1>
             <p className="text-base leading-relaxed text-stone-700">
-              Need happy birthday wishes that sound like you? Here are 320 birthday wishes for friends,
+              Need happy birthday wishes that sound like you? Here are 320 thoughtful messages for friends,
               sisters, coworkers, daughters, and more—organized by recipient, tone, and moment. Tap{" "}
-              <strong>Copy</strong> to paste anywhere, click <strong>Card</strong> for an artistic PNG
-              card, or browse{" "}
+              <strong>Copy</strong> to paste anywhere, click the image icon for an artistic PNG, or
+              browse{" "}
               <Link
                 href="/birthday-prayer"
                 className="font-medium text-orange-700 underline hover:text-orange-800"
@@ -176,7 +176,7 @@ export default function HomePage() {
                 className="h-44 w-full object-cover transition duration-300 group-hover:scale-105"
               />
               <p className="bg-amber-50 px-3 py-1.5 text-center text-xs font-bold text-amber-900">
-                ✨ Click &ldquo;Card&rdquo; on any wish or fly a Paper Plane →
+                ✨ Save any wish as a cute animal PNG or fly a Paper Plane →
               </p>
             </Link>
           </div>
@@ -199,7 +199,7 @@ export default function HomePage() {
                     href={`#${cat.id}`}
                     className="rounded-md border border-stone-200 bg-white px-2 py-1 text-xs font-medium text-stone-700 hover:border-orange-300 hover:bg-orange-50 hover:text-orange-800"
                   >
-                    {cat.title}
+                    {cat.title.replace(/^Birthday Wishes\s+/i, "")}
                   </a>
                 ))}
               </div>
@@ -215,7 +215,7 @@ export default function HomePage() {
                     href={`#${cat.id}`}
                     className="rounded-md border border-stone-200 bg-white px-2 py-1 text-xs font-medium text-stone-700 hover:border-amber-300 hover:bg-amber-50 hover:text-amber-800"
                   >
-                    {cat.title}
+                    {cat.title.replace(/\s*Birthday Wishes\s*/gi, " ").trim()}
                   </a>
                 ))}
               </div>
@@ -231,7 +231,7 @@ export default function HomePage() {
                     href={`#${cat.id}`}
                     className="rounded-md border border-stone-200 bg-white px-2 py-1 text-xs font-medium text-stone-700 hover:border-emerald-300 hover:bg-emerald-50 hover:text-emerald-800"
                   >
-                    {cat.title}
+                    {cat.title.replace(/^Birthday Wishes\s+/i, "")}
                   </a>
                 ))}
               </div>
