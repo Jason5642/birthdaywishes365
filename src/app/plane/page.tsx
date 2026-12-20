@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
 export default function PlanePage() {
   return (
-    <div className="space-y-6">
+    <div className="mx-auto max-w-7xl space-y-6 px-4 py-8 sm:px-8">
       <section className="text-center">
         <h1 className="font-serif-editorial text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
           Paper Plane Birthday Wish

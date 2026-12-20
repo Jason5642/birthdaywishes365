@@ -52,8 +52,8 @@ export default function RootLayout({
             __html: JSON.stringify(websiteSchema).replace(/</g, "\\u003c"),
           }}
         />
-        <header className="sticky top-0 z-40 border-b border-slate-800 bg-[#0b132b]/95 text-slate-100 backdrop-blur-xs">
-          <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
+        <header className="sticky top-0 z-40 w-full border-b border-slate-800 bg-[#0b132b]/95 text-slate-100 backdrop-blur-xs">
+          <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-8">
             <Link
               href="/"
               className="flex items-center gap-2 font-serif-editorial text-lg font-bold tracking-tight text-white"
@@ -87,10 +87,10 @@ export default function RootLayout({
           </div>
         </header>
 
-        <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">{children}</main>
+        <main className="w-full">{children}</main>
 
-        <footer className="border-t border-slate-800 bg-[#090d1a] py-10 text-xs text-slate-400">
-          <div className="mx-auto max-w-5xl space-y-4 px-4 sm:px-6">
+        <footer className="w-full border-t border-slate-800 bg-[#090d1a] py-10 text-xs text-slate-400">
+          <div className="mx-auto max-w-7xl space-y-4 px-4 sm:px-8">
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
               <div>
                 <p className="font-serif-editorial text-sm font-bold text-white">BirthdayWishes365</p>

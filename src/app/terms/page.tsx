@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <article className="mx-auto max-w-3xl space-y-6 rounded-2xl border border-stone-200 bg-[#fdfbf7] p-6 text-stone-800 shadow-xs sm:p-10">
+    <div className="px-4 py-8 sm:px-8">
+    <article className="mx-auto max-w-4xl space-y-6 rounded-2xl border border-stone-200 bg-[#fdfbf7] p-6 text-stone-800 shadow-xs sm:p-10">
       <h1 className="font-serif-editorial text-3xl font-bold text-stone-900">Terms of Service</h1>
       <p className="text-xs text-stone-500">Last updated: December 19, 2026</p>
 
@@ -58,6 +59,7 @@ export default function TermsPage() {
         </p>
       </section>
     </article>
+    </div>
   );
 }
 

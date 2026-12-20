@@ -41,7 +41,7 @@ export default function SurprisePage() {
   };
 
   return (
-    <div className="space-y-12">
+    <div className="mx-auto max-w-7xl space-y-12 px-4 py-8 sm:px-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{

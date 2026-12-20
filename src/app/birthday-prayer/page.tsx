@@ -42,7 +42,7 @@ export default function BirthdayPrayerPage() {
   };
 
   return (
-    <div className="space-y-10">
+    <div className="mx-auto max-w-7xl space-y-10 px-4 py-8 sm:px-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
