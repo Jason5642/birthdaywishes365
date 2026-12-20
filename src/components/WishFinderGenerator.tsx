@@ -165,18 +165,33 @@ export function WishFinderGenerator() {
   const [length, setLength] = useState<FinderLength>("medium");
   const [personality, setPersonality] = useState<FinderPersonality>("warm-kind");
   const [name, setName] = useState("");
+  const [fromName, setFromName] = useState("");
   const [age, setAge] = useState("");
   const [memory, setMemory] = useState("");
   const [variantSeed, setVariantSeed] = useState(0);
   const [results, setResults] = useState<string[] | null>(null);
   const [cardText, setCardText] = useState<string | null>(null);
 
+  const isParentRole = recipient === "mom" || recipient === "dad";
+  const resolvedRecipientName = isParentRole
+    ? RECIPIENT_LABELS[recipient]
+    : name.trim() || RECIPIENT_LABELS[recipient];
+
   function handleGenerate(e: React.FormEvent) {
     e.preventDefault();
     const nextSeed = variantSeed + 1;
     setVariantSeed(nextSeed);
     setResults(
-      buildPersonalizedWishes(recipient, tone, length, personality, name, age, memory, nextSeed)
+      buildPersonalizedWishes(
+        recipient,
+        tone,
+        length,
+        personality,
+        isParentRole ? "" : name,
+        age,
+        memory,
+        nextSeed
+      )
     );
   }
 
@@ -258,19 +273,35 @@ export function WishFinderGenerator() {
           </select>
         </div>
 
-        <div>
-          <label className="block text-[11px] font-bold text-stone-700 uppercase">
-            Name (Optional)
-          </label>
-          <input
-            type="text"
-            maxLength={28}
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            placeholder="e.g. Sarah"
-            className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
-          />
-        </div>
+        {!isParentRole ? (
+          <div>
+            <label className="block text-[11px] font-bold text-stone-700 uppercase">
+              Their Name (Optional)
+            </label>
+            <input
+              type="text"
+              maxLength={28}
+              value={name}
+              onChange={(e) => setName(e.target.value)}
+              placeholder="e.g. Sarah"
+              className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
+            />
+          </div>
+        ) : (
+          <div>
+            <label className="block text-[11px] font-bold text-stone-700 uppercase">
+              From (Your Name)
+            </label>
+            <input
+              type="text"
+              maxLength={28}
+              value={fromName}
+              onChange={(e) => setFromName(e.target.value)}
+              placeholder="e.g. Alex"
+              className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
+            />
+          </div>
+        )}
 
         <div>
           <label className="block text-[11px] font-bold text-stone-700 uppercase">
@@ -345,6 +376,8 @@ export function WishFinderGenerator() {
         <WishCardModal
           text={cardText}
           categoryTitle={`Birthday Wishes for ${RECIPIENT_LABELS[recipient]}`}
+          defaultTo={resolvedRecipientName}
+          defaultFrom={fromName.trim()}
           onClose={() => setCardText(null)}
         />
       )}

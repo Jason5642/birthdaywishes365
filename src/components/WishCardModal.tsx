@@ -6,6 +6,8 @@ import { drawCuteAnimal } from "./PaperPlaneGame";
 interface WishCardModalProps {
   text: string;
   categoryTitle: string;
+  defaultTo?: string;
+  defaultFrom?: string;
   onClose: () => void;
 }
 
@@ -162,9 +164,18 @@ function drawArtisticDecorations(
   }
 }
 
-export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalProps) {
+export function WishCardModal({
+  text,
+  categoryTitle,
+  defaultTo = "",
+  defaultFrom = "",
+  onClose,
+}: WishCardModalProps) {
   const [themeId, setThemeId] = useState<CardThemeId>("botanical");
   const [animal, setAnimal] = useState<"bear" | "bunny" | "kitty">("bear");
+  const [toName, setToName] = useState(defaultTo);
+  const [fromName, setFromName] = useState(defaultFrom);
+  const [showWatermark, setShowWatermark] = useState(false);
   const [copiedShare, setCopiedShare] = useState(false);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
@@ -201,11 +212,14 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
     // Cute Cartoon Animal Mascot
     drawCuteAnimal(ctx, animal, w / 2, 230);
 
-    // Top badge
+    // Top badge (shows "TO: [Name]" when provided, or category title)
     ctx.fillStyle = theme.accentColor;
     ctx.textAlign = "center";
-    ctx.font = "bold 22px Georgia, serif";
-    ctx.fillText(categoryTitle.toUpperCase(), w / 2, 360);
+    ctx.font = "bold 24px Georgia, serif";
+    const headerLabel = toName.trim()
+      ? `FOR ${toName.trim().toUpperCase()}`
+      : categoryTitle.toUpperCase();
+    ctx.fillText(headerLabel, w / 2, 360);
 
     // Divider
     ctx.strokeStyle = theme.accentColor;
@@ -217,7 +231,7 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
 
     // Wrapped wish text
     ctx.fillStyle = theme.textColor;
-    ctx.font = "italic 42px Georgia, serif";
+    ctx.font = "italic 40px Georgia, serif";
     const maxWidth = w - 240;
     const words = text.split(" ");
     const lines: string[] = [];
@@ -234,19 +248,30 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
     }
     if (currentLine.trim()) lines.push(currentLine.trim());
 
-    const lineHeight = 62;
-    let startY = 465;
+    const lineHeight = 58;
+    let startY = 455;
 
     for (const line of lines) {
       ctx.fillText(line, w / 2, startY);
       startY += lineHeight;
     }
 
-    // Footer watermark
-    ctx.fillStyle = theme.subColor;
-    ctx.font = "bold 22px Georgia, serif";
-    ctx.fillText("birthdaywishes365.com", w / 2, h - 102);
-  }, [text, categoryTitle, theme, animal]);
+    // Personal "From" signature
+    if (fromName.trim()) {
+      ctx.fillStyle = theme.accentColor;
+      ctx.font = "bold 28px Georgia, serif";
+      ctx.fillText(`— With love, ${fromName.trim()}`, w / 2, Math.min(h - 150, startY + 42));
+    }
+
+    // Optional subtle watermark (off by default for clean personal gifting)
+    if (showWatermark) {
+      ctx.fillStyle = theme.subColor;
+      ctx.globalAlpha = 0.65;
+      ctx.font = "18px Georgia, serif";
+      ctx.fillText("birthdaywishes365.com", w / 2, h - 92);
+      ctx.globalAlpha = 1;
+    }
+  }, [text, categoryTitle, theme, animal, toName, fromName, showWatermark]);
 
   function handleDownload() {
     const canvas = canvasRef.current;
@@ -335,6 +360,36 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
             </button>
           ))}
         </div>
+
+        {/* To / From Signature + Optional Watermark */}
+        <div className="mt-3 grid grid-cols-2 gap-2">
+          <input
+            type="text"
+            maxLength={28}
+            value={toName}
+            onChange={(e) => setToName(e.target.value)}
+            placeholder="To (e.g. Mom, Sarah)"
+            className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs text-stone-800"
+          />
+          <input
+            type="text"
+            maxLength={28}
+            value={fromName}
+            onChange={(e) => setFromName(e.target.value)}
+            placeholder="From (Your Name)"
+            className="rounded-lg border border-stone-300 px-2.5 py-1.5 text-xs text-stone-800"
+          />
+        </div>
+
+        <label className="mt-2 flex cursor-pointer items-center gap-1.5 text-[11px] text-stone-500">
+          <input
+            type="checkbox"
+            checked={showWatermark}
+            onChange={(e) => setShowWatermark(e.target.checked)}
+            className="rounded-xs"
+          />
+          <span>Add tiny site credit (off by default for clean gifting)</span>
+        </label>
 
         {/* Live Canvas Preview */}
         <div className="mt-3 overflow-hidden rounded-xl border border-stone-200 bg-stone-100">
