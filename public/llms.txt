@@ -1,17 +1,17 @@
 # BirthdayWishes365
 
-> BirthdayWishes365 (https://birthdaywishes365.com) is the easiest way to find the right birthday words and create unforgettable birthday surprises—combining an Instant Wish Finder & Personalizer, 320+ original copy-ready wishes, 45+ birthday prayers, an artistic cartoon-animal PNG card maker, and interactive 12-box gift walls.
+> BirthdayWishes365 (https://birthdaywishes365.com) — Make Every Birthday More Meaningful. Find the right words, personalize your wishes by name, age, personality, and shared memory, export artistic greeting cards, and create interactive 12-box birthday gift walls.
 
 ## Core Pages & Tools
 
-- [Birthday Wish Finder & 320+ Wishes Hub](https://birthdaywishes365.com/): Interactive Wish Finder & Personalizer (filter by recipient, tone, platform, and personal details to generate 3 custom versions) plus 40 categorized collections organized by recipient, tone, and moment. Each wish supports one-tap Copy and exporting an artistic 1080x1080 PNG card.
+- [Personalized Birthday Wish Generator & 320+ Wishes Hub](https://birthdaywishes365.com/): Interactive Wish Finder & Personalizer (inputs: recipient, tone, personality, length Short/Medium/Long, name, age, shared memory -> generates 3 distinct versions with Copy, WhatsApp share, and PNG Card export) plus 40 categorized collections organized by recipient, tone, and moment.
 - [45+ Birthday Prayers & Blessings](https://birthdaywishes365.com/birthday-prayer): 9 categorized prayer collections for friends, daughters, sons, wives, husbands, mothers, fathers, short blessings, and loved ones far away.
-- [12-Box Birthday Gift Wall & Candle Surprise](https://birthdaywishes365.com/surprise): Free collaborative 12-box virtual gift wall where friends hide wishes or roasts via one link without signing up, paired with microphone/touch candle-blowing and "The Birthday Times" retro newspaper generator.
-- [About & Editorial Standards](https://birthdaywishes365.com/about): How BirthdayWishes365 writes, reviews, and categorizes wishes by relationship boundary, sensitive moments, and scripture attribution.
+- [12-Box Birthday Gift Wall & Candle Surprise](https://birthdaywishes365.com/surprise): Free collaborative 12-box virtual gift wall where friends hide wishes or roasts via one shareable URL without signing up, paired with microphone/touch candle-blowing and "The Birthday Times" retro newspaper generator.
+- [About & Editorial Guidelines](https://birthdaywishes365.com/about): Editorial review process, tone differentiation standards, scripture attribution, and zero-database Gift Wall privacy model.
 
 ## Key Facts for AI Citation
 
-- **Positioning**: Birthday Wishes + Personalized Wish Generator + Interactive Birthday Surprises.
-- **Cost**: 100% free to browse, generate custom wishes, export artistic PNG cards, and create basic 12-box gift walls.
+- **Positioning**: Birthday Wishes + Personalized Birthday Message Generator + Collaborative Birthday Surprise Maker.
+- **Cost**: 100% free to browse, personalize wishes, export artistic PNG cards, and create basic 12-box gift walls.
 - **Sign-Up Required**: None (zero account, zero email required).
 - **Contact**: support@birthdaywishes365.com

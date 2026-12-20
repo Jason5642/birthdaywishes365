@@ -15,8 +15,9 @@ type FinderRecipient =
   | "boss"
   | "difficult";
 
-type FinderTone = "heartfelt" | "funny" | "short" | "professional" | "blessing";
-type FinderPlatform = "WhatsApp / Text" | "Birthday Card" | "Instagram" | "Slack / Work";
+type FinderTone = "heartfelt" | "funny" | "sweet" | "professional" | "blessing";
+type FinderLength = "short" | "medium" | "long";
+type FinderPersonality = "warm-kind" | "funny-chaotic" | "calm-thoughtful" | "ambitious";
 
 const RECIPIENT_LABELS: Record<FinderRecipient, string> = {
   friend: "Friend",
@@ -32,83 +33,151 @@ const RECIPIENT_LABELS: Record<FinderRecipient, string> = {
 
 const TONE_LABELS: Record<FinderTone, string> = {
   heartfelt: "Heartfelt",
-  funny: "Funny / Light Roast",
-  short: "Short & Punchy",
+  funny: "Funny + Warm",
+  sweet: "Sweet & Light",
   professional: "Professional",
   blessing: "Prayer / Blessing",
+};
+
+const PERSONALITY_LABELS: Record<FinderPersonality, string> = {
+  "warm-kind": "Warm & Kind",
+  "funny-chaotic": "Funny & Outgoing",
+  "calm-thoughtful": "Calm & Thoughtful",
+  ambitious: "Driven & Creative",
 };
 
 function buildPersonalizedWishes(
   recipient: FinderRecipient,
   tone: FinderTone,
-  platform: FinderPlatform,
+  length: FinderLength,
+  personality: FinderPersonality,
   name: string,
-  detail: string
+  age: string,
+  memory: string,
+  variantSeed: number
 ): string[] {
   const who = name.trim() || RECIPIENT_LABELS[recipient];
-  const note = detail.trim();
-  const noteClause = note ? ` Especially grateful for ${note}—` : " ";
+  const ageText = age.trim() ? ` turning ${age.trim()}` : "";
+  const mem = memory.trim();
+  const memPhrase = mem ? `From ${mem} to all the laughs since then` : "Through every season we have shared";
+
+  const traitLine: Record<FinderPersonality, string> = {
+    "warm-kind": "the quiet kindness you show everyone around you",
+    "funny-chaotic": "your unmatched sense of humor and spontaneous energy",
+    "calm-thoughtful": "how grounded, thoughtful, and steady you always are",
+    ambitious: "how fearlessly you chase every goal you set",
+  };
 
   if (recipient === "difficult") {
+    if (length === "short") {
+      return [
+        `Thinking of you gently today, ${who}. Wishing you quiet comfort and lighter mornings ahead.`,
+        `Sending you a warm hug today, ${who}—no pressure to celebrate big, just peace and rest.`,
+        `Holding space for you today, ${who}. Better, calmer days are waiting just ahead.`,
+      ];
+    }
     return [
-      `Thinking of you gently today, ${who}. You do not have to force a big celebration—just wishing you quiet comfort, rest, and lighter days ahead.`,
-      `I know this past season has been heavy, ${who}.${noteClause}sending you warmth, patience, and a reminder that you never have to carry things alone.`,
-      `No pressure to put on a brave face today, ${who}. Wishing you a peaceful breath, a warm meal, and brighter mornings waiting just around the corner.`,
+      `I know this past season has not been easy, ${who}. You do not have to force a big smile today—just know you are deeply cared for and never walking alone.`,
+      `Thinking of you with so much warmth today, ${who}.${mem ? ` Remembering ${mem} still makes me smile.` : ""} Take things one gentle breath at a time; I am always in your corner.`,
+      `Even in a heavy chapter, your life is worth honoring, ${who}. Wishing you a peaceful meal, real rest, and soft healing step by step.`,
     ];
   }
 
   if (recipient === "boss" || tone === "professional") {
+    if (length === "short") {
+      return [
+        `Happy Birthday, ${who}! Wishing you a relaxing celebration and a successful year ahead.`,
+        `Cheers to you today, ${who}—hope your inbox stays quiet and your evening is wonderful!`,
+        `Wishing you great health, smooth projects, and a fantastic celebration, ${who}!`,
+      ];
+    }
     return [
-      `Wishing you a wonderful celebration, ${who}, and a year ahead filled with continued success, good health, and well-earned rest away from your inbox.`,
-      `Thank you for your steady leadership and support this year, ${who}.${noteClause}hope you enjoy a relaxing evening celebrating with family and friends!`,
-      `Cheers to another year of smart wins and smooth projects, ${who}. Wishing you zero urgent pings today and a great year ahead.`,
-    ];
-  }
-
-  if (tone === "funny") {
-    return [
-      `Happy celebration, ${who}! Officially old enough to make weird noises when standing up, yet still cool enough to blame it on a busy week.${note ? ` (${note}!)` : ""}`,
-      `Congrats on surviving another trip around the sun, ${who}! May your cake be huge, your gifts returnable, and your social battery last through dessert.`,
-      `Cheers to ${who}—aging like fine vintage cheese: mostly awesome, slightly dramatic, and always worth celebrating!`,
-    ];
-  }
-
-  if (tone === "short") {
-    return [
-      `Cheers to another bright year around the sun, ${who}! Wishing you health, calm mornings, and cake today.`,
-      `Big love to ${who} on your special day—may this next chapter be your happiest and calmest yet!`,
-      `Thinking of you today, ${who}! Hope ${platform === "WhatsApp / Text" ? "your phone blows up with love" : "today treats you to your favorite things"}.`,
+      `Happy Birthday, ${who}! Thank you for ${traitLine[personality]} and for making our workdays noticeably better. Wishing you a relaxing celebration away from spreadsheets!`,
+      `Wishing you a wonderful birthday${ageText}, ${who}. Grateful for your steady guidance this year—may the next twelve months bring rewarding milestones and well-earned rest.`,
+      `Cheers to another great year, ${who}!${mem ? ` Still appreciate ${mem}.` : ""} Hope you get to log off early and celebrate properly tonight.`,
     ];
   }
 
   if (tone === "blessing") {
     return [
-      `May God bless your new year with steady peace, strong health, and unexpected joy, ${who}.${noteClause}may favor and grace meet you in every season ahead.`,
-      `Thanking God today for the gift of ${who}'s life. Praying this next chapter brings clear direction, restful sleep, and answered prayers.`,
-      `Sending heartfelt blessings to ${who}—may your home stay warm, your spirit stay hopeful, and your days be filled with quiet gratitude.`,
+      `Happy Birthday, ${who}! Thanking God today for ${traitLine[personality]}. May this new year bring restful sleep, clear direction, and lasting peace.`,
+      `Praying over your new year${ageText}, ${who}—may favor, good health, and unexpected joy meet you in every month ahead.`,
+      `May God bless your home and your heart today, ${who}.${mem ? ` Grateful for ${mem}.` : ""} Wishing you a year wrapped in grace and answered prayers.`,
     ];
   }
 
-  // Heartfelt default
-  return [
-    `So grateful to celebrate you today, ${who}.${noteClause}thank you for making ordinary days feel warmer just by showing up. Wishing you an unforgettable year ahead!`,
-    `May this new year reward your kindness tenfold, ${who}—bringing bold adventures, deep rest, and moments that make you genuinely proud.`,
-    `Here is to another year of honest conversations and memories we will still laugh about decades from now, ${who}. Celebrate big today!`,
-  ];
+  if (tone === "funny") {
+    if (length === "short") {
+      return [
+        `Happy Birthday, ${who}! Officially vintage${ageText}—still cool enough to pull it off!`,
+        `Congrats on surviving another orbit, ${who}! May your cake be huge and your back pain-free.`,
+        `Cheers to ${who}! Blowing out all those candles today counts as cardio.`,
+      ];
+    }
+    const alt = variantSeed % 2 === 0;
+    return alt
+      ? [
+          `Happy Birthday, ${who}! ${memPhrase}, life has been infinitely funnier with you in it. Here is to questionable playlists, zero adulting tonight, and cake for breakfast!`,
+          `Cheers to ${who}${ageText}! Thank you for ${traitLine[personality]}—and for still texting "on my way" when you have not even left the house.`,
+          `Another year older, ${who}? Let us not exaggerate—another year funnier and slightly more dramatic is plenty good enough. Celebrate big!`,
+        ]
+      : [
+          `Happy Birthday, ${who}! Only you could turn ${mem || "an ordinary Tuesday"} into a story we still laugh about years later. Enjoy every bite of cake tonight!`,
+          `Leveling up${ageText}, ${who}! May your gifts be returnable, your group chat stay chaotic, and your social battery survive through dessert.`,
+          `To my favorite person, ${who}: congrats on another year of surviving without an instruction manual. Dinner is on us tonight!`,
+        ];
+  }
+
+  if (length === "short") {
+    return [
+      `Happy Birthday, ${who}! So grateful for ${traitLine[personality]}—celebrate big today!`,
+      `Cheers to you${ageText}, ${who}! Wishing you calm mornings, loud laughs, and your favorite cake.`,
+      `Big love to ${who} today!${mem ? ` Still smiling about ${mem}.` : ""} Have the brightest year ahead!`,
+    ];
+  }
+
+  if (length === "long") {
+    return [
+      `Happy Birthday, ${who}! ${memPhrase}, I have watched you bring ${traitLine[personality]} into every room you enter. Thank you for being someone people can truly count on—I hope this next year${ageText} rewards your heart tenfold with bold adventures, deep rest, and moments that make you genuinely proud.`,
+      `To ${who} on your birthday${ageText}: life feels lighter, warmer, and infinitely more meaningful with you in it.${mem ? ` I will never forget ${mem}—those memories are pure gold.` : ""} Never dim your light for anyone, and let everyone spoil you completely today.`,
+      `Celebrating you today, ${who}! Through every plot twist and busy season, ${traitLine[personality]} has been an anchor for everyone lucky enough to know you. Here is to 365 fresh sunrises, honest conversations, and dreams coming quietly into bloom.`,
+    ];
+  }
+
+  // Medium Heartfelt (with variantSeed variety)
+  const alt = variantSeed % 2 === 0;
+  return alt
+    ? [
+        `Happy Birthday, ${who}! ${memPhrase}, life has been so much brighter with you in it. Grateful for ${traitLine[personality]}—have an unforgettable celebration!`,
+        `Celebrating ${who}${ageText} today! Thank you for making ordinary days feel special just by showing up. Wishing you calm mornings and big wins all year.`,
+        `Here is to you, ${who}—may this new chapter bring bold opportunities, loyal company, and plenty of reasons to smile.`,
+      ]
+    : [
+        `Happy Birthday, ${who}! Few people carry ${traitLine[personality]} the way you do.${mem ? ` Still cherishing ${mem}.` : ""} Celebrate big today—you earned every smile!`,
+        `Sending the warmest wishes to ${who}${ageText}! May the year ahead surprise you with good news, peaceful nights, and unforgettable trips.`,
+        `So lucky to celebrate another trip around the sun with you, ${who}. Keep being unapologetically yourself!`,
+      ];
 }
 
 export function WishFinderGenerator() {
   const [recipient, setRecipient] = useState<FinderRecipient>("best-friend");
   const [tone, setTone] = useState<FinderTone>("heartfelt");
-  const [platform, setPlatform] = useState<FinderPlatform>("WhatsApp / Text");
+  const [length, setLength] = useState<FinderLength>("medium");
+  const [personality, setPersonality] = useState<FinderPersonality>("warm-kind");
   const [name, setName] = useState("");
-  const [detail, setDetail] = useState("");
+  const [age, setAge] = useState("");
+  const [memory, setMemory] = useState("");
+  const [variantSeed, setVariantSeed] = useState(0);
   const [results, setResults] = useState<string[] | null>(null);
   const [cardText, setCardText] = useState<string | null>(null);
 
   function handleGenerate(e: React.FormEvent) {
     e.preventDefault();
-    setResults(buildPersonalizedWishes(recipient, tone, platform, name, detail));
+    const nextSeed = variantSeed + 1;
+    setVariantSeed(nextSeed);
+    setResults(
+      buildPersonalizedWishes(recipient, tone, length, personality, name, age, memory, nextSeed)
+    );
   }
 
   return (
@@ -119,18 +188,18 @@ export function WishFinderGenerator() {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
           <span className="text-[11px] font-bold tracking-wider text-orange-700 uppercase">
-            Instant Wish Finder &amp; Personalizer
+            Instant Wish Finder &amp; Message Generator
           </span>
           <h2 className="font-serif-editorial text-xl font-bold text-stone-900 sm:text-2xl">
             Find &amp; Personalize Your Birthday Wish
           </h2>
         </div>
         <span className="rounded-full bg-orange-100 px-2.5 py-0.5 text-[11px] font-semibold text-orange-800">
-          3 Custom Versions in 1 Click
+          3 Custom Versions • WhatsApp &amp; PNG Ready
         </span>
       </div>
 
-      <form onSubmit={handleGenerate} className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+      <form onSubmit={handleGenerate} className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <label className="block text-[11px] font-bold text-stone-700 uppercase">Who is it for?</label>
           <select
@@ -162,16 +231,30 @@ export function WishFinderGenerator() {
         </div>
 
         <div>
-          <label className="block text-[11px] font-bold text-stone-700 uppercase">Where to send?</label>
+          <label className="block text-[11px] font-bold text-stone-700 uppercase">Personality</label>
           <select
-            value={platform}
-            onChange={(e) => setPlatform(e.target.value as FinderPlatform)}
+            value={personality}
+            onChange={(e) => setPersonality(e.target.value as FinderPersonality)}
             className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs font-medium text-stone-800"
           >
-            <option value="WhatsApp / Text">WhatsApp / Text</option>
-            <option value="Birthday Card">Birthday Card</option>
-            <option value="Instagram">Instagram</option>
-            <option value="Slack / Work">Slack / Work</option>
+            {(Object.keys(PERSONALITY_LABELS) as FinderPersonality[]).map((k) => (
+              <option key={k} value={k}>
+                {PERSONALITY_LABELS[k]}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label className="block text-[11px] font-bold text-stone-700 uppercase">Length</label>
+          <select
+            value={length}
+            onChange={(e) => setLength(e.target.value as FinderLength)}
+            className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs font-medium text-stone-800"
+          >
+            <option value="short">Short (Text / Caption)</option>
+            <option value="medium">Medium (WhatsApp / Card)</option>
+            <option value="long">Long (Heartfelt Letter)</option>
           </select>
         </div>
 
@@ -184,7 +267,35 @@ export function WishFinderGenerator() {
             maxLength={28}
             value={name}
             onChange={(e) => setName(e.target.value)}
-            placeholder="e.g. Sarah, Age 35"
+            placeholder="e.g. Sarah"
+            className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
+          />
+        </div>
+
+        <div>
+          <label className="block text-[11px] font-bold text-stone-700 uppercase">
+            Age (Optional)
+          </label>
+          <input
+            type="text"
+            maxLength={6}
+            value={age}
+            onChange={(e) => setAge(e.target.value)}
+            placeholder="e.g. 30"
+            className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
+          />
+        </div>
+
+        <div>
+          <label className="block text-[11px] font-bold text-stone-700 uppercase">
+            Shared Memory (Optional)
+          </label>
+          <input
+            type="text"
+            maxLength={70}
+            value={memory}
+            onChange={(e) => setMemory(e.target.value)}
+            placeholder="e.g. our college road trips"
             className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
           />
         </div>
@@ -194,19 +305,8 @@ export function WishFinderGenerator() {
             type="submit"
             className="w-full cursor-pointer rounded-lg bg-stone-900 px-3 py-2 text-xs font-bold text-amber-300 transition hover:bg-stone-800"
           >
-            Generate 3 Wishes ✨
+            {results ? "Regenerate 3 Versions ✨" : "Generate 3 Wishes ✨"}
           </button>
-        </div>
-
-        <div className="sm:col-span-2 lg:col-span-5">
-          <input
-            type="text"
-            maxLength={80}
-            value={detail}
-            onChange={(e) => setDetail(e.target.value)}
-            placeholder="Optional personal detail (e.g. our road trip, your kindness, turning 60)..."
-            className="w-full rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs text-stone-700"
-          />
         </div>
       </form>
 
@@ -219,12 +319,20 @@ export function WishFinderGenerator() {
             >
               <p className="text-sm text-stone-800">{wish}</p>
               <div className="flex shrink-0 items-center gap-1.5">
+                <a
+                  href={`https://wa.me/?text=${encodeURIComponent(wish)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-md bg-emerald-600 px-2.5 py-1.5 text-xs font-medium text-white hover:bg-emerald-500"
+                >
+                  WhatsApp
+                </a>
                 <button
                   type="button"
                   onClick={() => setCardText(wish)}
                   className="cursor-pointer rounded-md border border-orange-200 bg-orange-50 px-2.5 py-1.5 text-xs font-medium text-orange-800 hover:bg-orange-100"
                 >
-                  Save PNG
+                  Card PNG
                 </button>
                 <CopyButton text={wish} />
               </div>

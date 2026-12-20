@@ -136,10 +136,9 @@ export default function HomePage() {
               Birthday Wishes — 320 Happy Birthday Wishes to Copy
             </h1>
             <p className="text-base leading-relaxed text-stone-700">
-              Need happy birthday wishes that sound like you? Here are 320 thoughtful messages for friends,
-              sisters, coworkers, daughters, and more—organized by recipient, tone, and moment. Tap{" "}
-              <strong>Copy</strong> to paste anywhere, click the image icon for an artistic PNG, or
-              browse{" "}
+              Need happy birthday wishes that sound like you? Find, personalize, and copy 320 messages
+              for friends, sisters, coworkers, and family—or create a collaborative 12-box birthday
+              surprise and{" "}
               <Link
                 href="/birthday-prayer"
                 className="font-medium text-orange-700 underline hover:text-orange-800"
