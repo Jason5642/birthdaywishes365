@@ -152,17 +152,23 @@ export default function HomePage() {
                 .
               </p>
               <div className="flex flex-wrap items-center gap-3 pt-1">
-                <Link
-                  href="/plane"
-                  className="rounded-xl bg-gradient-to-r from-orange-600 to-rose-600 px-5 py-2.5 text-sm font-bold text-white shadow-md transition hover:from-orange-500 hover:to-rose-500"
+                <a
+                  href="#wish-generator"
+                  className="rounded-xl bg-stone-900 px-5 py-2.5 text-sm font-bold text-amber-300 shadow-md transition hover:bg-stone-800"
                 >
-                  ✈️ Fold &amp; Fly a Paper Plane →
-                </Link>
+                  ✨ Personalize a Wish
+                </a>
                 <Link
                   href="/surprise"
-                  className="rounded-xl border border-rose-300 bg-white px-5 py-2.5 text-sm font-bold text-rose-800 shadow-xs transition hover:bg-rose-50"
+                  className="rounded-xl bg-gradient-to-r from-orange-600 to-rose-600 px-5 py-2.5 text-sm font-bold text-white shadow-md transition hover:from-orange-500 hover:to-rose-500"
                 >
                   🎁 Create a 12-Box Gift Wall →
+                </Link>
+                <Link
+                  href="/plane"
+                  className="rounded-xl border border-rose-300 bg-white px-4 py-2.5 text-sm font-bold text-rose-800 shadow-xs transition hover:bg-rose-50"
+                >
+                  ✈️ Fly a Paper Plane
                 </Link>
               </div>
             </div>
@@ -281,7 +287,9 @@ export default function HomePage() {
       {/* Main Wide Content Area (max-w-7xl) */}
       <div className="mx-auto max-w-7xl space-y-12 px-4 py-8 sm:px-8 sm:py-10">
         {/* Personalized Wish Finder & Generator */}
-        <WishFinderGenerator />
+        <div id="wish-generator" className="scroll-mt-20">
+          <WishFinderGenerator />
+        </div>
 
         {/* First 10 Categories in 2-Column Wide Grid */}
         <div className="grid gap-6 lg:grid-cols-2">
@@ -370,6 +378,40 @@ export default function HomePage() {
           <WhyPeopleLoveItSection />
           <WhoMakesOneSection />
         </div>
+
+        {/* How to Write a Personal Birthday Message Guide */}
+        <section className="mx-auto max-w-4xl rounded-2xl border border-stone-200/90 bg-[#fdfbf7] p-6 shadow-xs">
+          <p className="text-xs font-bold tracking-widest text-orange-700 uppercase">Writing Guide</p>
+          <h2 className="mt-1 font-serif-editorial text-2xl font-bold text-stone-900">
+            How to Write a Personal Birthday Message That Sounds Like You
+          </h2>
+          <div className="mt-4 grid gap-4 text-sm text-stone-700 sm:grid-cols-3">
+            <div className="rounded-xl border border-stone-200 bg-white p-4">
+              <p className="font-bold text-stone-900">1. Match the Relationship</p>
+              <p className="mt-1 text-xs leading-relaxed text-stone-600">
+                Keep coworker and boss notes warm and concise; save inside jokes, shared memories, and
+                teasing roasts for close friends and siblings.
+              </p>
+            </div>
+            <div className="rounded-xl border border-stone-200 bg-white p-4">
+              <p className="font-bold text-stone-900">2. Add One Specific Detail</p>
+              <p className="mt-1 text-xs leading-relaxed text-stone-600">
+                Mentioning a road trip, coffee habit, or milestone age turns any template into a
+                message written for them alone.
+              </p>
+            </div>
+            <div className="rounded-xl border border-stone-200 bg-white p-4">
+              <p className="font-bold text-stone-900">3. Pick the Right Format</p>
+              <p className="mt-1 text-xs leading-relaxed text-stone-600">
+                Use 1-sentence wishes for WhatsApp/SMS, a cartoon animal PNG card for family, or a{" "}
+                <Link href="/surprise" className="font-semibold text-rose-700 underline">
+                  12-Box Gift Wall
+                </Link>{" "}
+                for group surprises.
+              </p>
+            </div>
+          </div>
+        </section>
 
         {/* Accordion FAQ Section */}
         <section className="mx-auto max-w-4xl space-y-4">

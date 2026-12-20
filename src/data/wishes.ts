@@ -22,14 +22,14 @@ export const WISH_CATEGORIES: WishCategory[] = [
     intro:
       "Whether you are sending quick friend birthday wishes or writing a thoughtful note, these birthday wishes friend messages celebrate every shared laugh.",
     wishes: [
-      "Wishing you a year filled with unexpected wins, calm mornings, and evenings surrounded by people who truly get you.",
-      "May this new chapter bring you bold adventures, steady peace, and more reasons to smile than you can count.",
-      "Thank you for making ordinary days feel lighter just by showing up. Have a bright and unforgettable celebration!",
-      "Here is to another year of honest conversations, spontaneous plans, and memories we will still laugh about decades from now.",
+      "Happy birthday! Hope you get to relax, eat something amazing, and spend the day with people who make you happy. You deserve it!",
+      "So glad you were born! Here is to another year of honest conversations, spontaneous plans, and memories we will still laugh about decades from now.",
+      "Another year older and somehow still my favorite person to grab coffee with. Have a bright and unforgettable celebration!",
+      "No big speech needed today—just wanted to say how grateful I am for our friendship. Enjoy every minute!",
       "Hope today treats you to your favorite food, zero stress, and the kind of joy that lingers all year long.",
-      "You deserve every good thing heading your way this year. Wishing you health, clarity, and endless laughter.",
+      "Thank you for making ordinary days feel lighter just by showing up. Wishing you health, clarity, and endless laughter.",
       "Cheers to a friend who listens without judgment and celebrates every small victory. Enjoy your special day to the fullest!",
-      "May your inbox stay quiet, your coffee stay warm, and your next twelve months exceed every expectation.",
+      "Inbox quiet, coffee warm, and zero chores on the schedule—that is my birthday wish for you today!",
     ],
   },
   {
@@ -226,13 +226,13 @@ export const WISH_CATEGORIES: WishCategory[] = [
     intro:
       "Keep things warm and professional with coworker birthday messages that brighten Slack channels, team chats, and office notes.",
     wishes: [
-      "Wishing you a fantastic celebration and a year ahead filled with smooth projects, great coffee, and zero last-minute meetings!",
+      "Happy birthday! Hope you have a great day and manage to escape the meeting invites for once!",
       "Working alongside someone as dependable and upbeat as you makes every week better. Enjoy your special day!",
-      "Hope you get to log off early, enjoy your favorite meal, and celebrate properly tonight!",
+      "Hope you get to log off early, eat something incredible, and celebrate properly tonight!",
       "Cheers to another year of teamwork, smart wins, and keeping our team sane during busy weeks.",
-      "Wishing a wonderful colleague good health, career growth, and a very relaxing evening ahead.",
+      "So glad we get to work together—wishing you good health, career growth, and a very relaxing evening ahead.",
       "Thank you for always bringing positive energy and helpful ideas to the table. Have a great celebration!",
-      "May your inbox stay light today and your year ahead bring exciting milestones both in and out of work.",
+      "Zero urgent pings, maximum cake, and a fantastic year ahead—enjoy your day!",
       "Here is to a bright new chapter—hope today is packed with cake and zero spreadsheets!",
     ],
   },
@@ -515,7 +515,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "tone",
     title: "Birthday Wishes Quotes",
     intro:
-      "Share poetic and thoughtful birthday messages quotes that read like keepsake lines for a journal, toast, or caption.",
+      "Original birthday quotes and inspirational birthday lines written like keepsake notes for a journal, toast, or caption.",
     wishes: [
       "Count your life by smiles, not tears; count your age by friends, not years.",
       "Every year is a blank page—write a story this time that makes you proud to read aloud.",

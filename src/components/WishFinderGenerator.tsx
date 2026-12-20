@@ -169,7 +169,18 @@ export function WishFinderGenerator() {
   const [age, setAge] = useState("");
   const [memory, setMemory] = useState("");
   const [variantSeed, setVariantSeed] = useState(0);
-  const [results, setResults] = useState<string[] | null>(null);
+  const [results, setResults] = useState<string[] | null>(() =>
+    buildPersonalizedWishes(
+      "best-friend",
+      "heartfelt",
+      "medium",
+      "warm-kind",
+      "Sarah",
+      "",
+      "our college road trips",
+      0
+    )
+  );
   const [cardText, setCardText] = useState<string | null>(null);
 
   const isParentRole = recipient === "mom" || recipient === "dad";
