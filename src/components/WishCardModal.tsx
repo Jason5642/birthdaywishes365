@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { drawCuteAnimal } from "./PaperPlaneGame";
 
 interface WishCardModalProps {
   text: string;
@@ -163,6 +164,7 @@ function drawArtisticDecorations(
 
 export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalProps) {
   const [themeId, setThemeId] = useState<CardThemeId>("botanical");
+  const [animal, setAnimal] = useState<"bear" | "bunny" | "kitty">("bear");
   const [copiedShare, setCopiedShare] = useState(false);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
@@ -196,23 +198,26 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
     ctx.lineWidth = 2;
     ctx.strokeRect(66, 66, w - 132, h - 132);
 
+    // Cute Cartoon Animal Mascot
+    drawCuteAnimal(ctx, animal, w / 2, 230);
+
     // Top badge
     ctx.fillStyle = theme.accentColor;
     ctx.textAlign = "center";
-    ctx.font = "bold 24px Georgia, serif";
-    ctx.fillText(categoryTitle.toUpperCase(), w / 2, 185);
+    ctx.font = "bold 22px Georgia, serif";
+    ctx.fillText(categoryTitle.toUpperCase(), w / 2, 360);
 
     // Divider
     ctx.strokeStyle = theme.accentColor;
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.moveTo(w / 2 - 110, 212);
-    ctx.lineTo(w / 2 + 110, 212);
+    ctx.moveTo(w / 2 - 110, 382);
+    ctx.lineTo(w / 2 + 110, 382);
     ctx.stroke();
 
-    // Wrapped wish text centered vertically
+    // Wrapped wish text
     ctx.fillStyle = theme.textColor;
-    ctx.font = "italic 44px Georgia, serif";
+    ctx.font = "italic 42px Georgia, serif";
     const maxWidth = w - 240;
     const words = text.split(" ");
     const lines: string[] = [];
@@ -229,9 +234,8 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
     }
     if (currentLine.trim()) lines.push(currentLine.trim());
 
-    const lineHeight = 68;
-    const totalTextHeight = lines.length * lineHeight;
-    let startY = Math.max(310, (h - totalTextHeight) / 2 + 20);
+    const lineHeight = 62;
+    let startY = 465;
 
     for (const line of lines) {
       ctx.fillText(line, w / 2, startY);
@@ -241,8 +245,8 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
     // Footer watermark
     ctx.fillStyle = theme.subColor;
     ctx.font = "bold 22px Georgia, serif";
-    ctx.fillText("birthdaywishes365.com", w / 2, h - 108);
-  }, [text, categoryTitle, theme]);
+    ctx.fillText("birthdaywishes365.com", w / 2, h - 102);
+  }, [text, categoryTitle, theme, animal]);
 
   function handleDownload() {
     const canvas = canvasRef.current;
@@ -292,7 +296,7 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
           </button>
         </div>
 
-        {/* Artistic Theme selector */}
+        {/* Artistic Theme & Animal selector */}
         <div className="mt-3 flex flex-wrap gap-1.5">
           {THEMES.map((t) => (
             <button
@@ -306,6 +310,28 @@ export function WishCardModal({ text, categoryTitle, onClose }: WishCardModalPro
               }`}
             >
               {t.label}
+            </button>
+          ))}
+        </div>
+        <div className="mt-2 flex flex-wrap gap-1.5">
+          {(
+            [
+              ["bear", "🐻 Bear"],
+              ["bunny", "🐰 Bunny"],
+              ["kitty", "🐱 Kitty"],
+            ] as const
+          ).map(([id, lbl]) => (
+            <button
+              key={id}
+              type="button"
+              onClick={() => setAnimal(id)}
+              className={`cursor-pointer rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                animal === id
+                  ? "bg-amber-500 text-stone-950"
+                  : "border border-stone-200 bg-stone-50 text-stone-700 hover:bg-stone-100"
+              }`}
+            >
+              {lbl}
             </button>
           ))}
         </div>
