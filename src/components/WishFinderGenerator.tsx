@@ -273,7 +273,7 @@ export function WishFinderGenerator() {
           </select>
         </div>
 
-        {!isParentRole ? (
+        {!isParentRole && (
           <div>
             <label className="block text-[11px] font-bold text-stone-700 uppercase">
               Their Name (Optional)
@@ -287,21 +287,21 @@ export function WishFinderGenerator() {
               className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
             />
           </div>
-        ) : (
-          <div>
-            <label className="block text-[11px] font-bold text-stone-700 uppercase">
-              From (Your Name)
-            </label>
-            <input
-              type="text"
-              maxLength={28}
-              value={fromName}
-              onChange={(e) => setFromName(e.target.value)}
-              placeholder="e.g. Alex"
-              className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
-            />
-          </div>
         )}
+
+        <div>
+          <label className="block text-[11px] font-bold text-stone-700 uppercase">
+            From (Your Name)
+          </label>
+          <input
+            type="text"
+            maxLength={28}
+            value={fromName}
+            onChange={(e) => setFromName(e.target.value)}
+            placeholder="e.g. Alex"
+            className="mt-1 w-full rounded-lg border border-stone-300 bg-white px-2.5 py-2 text-xs text-stone-800"
+          />
+        </div>
 
         <div>
           <label className="block text-[11px] font-bold text-stone-700 uppercase">
