@@ -114,6 +114,9 @@ export default function RootLayout({
                 <Link href="/game" className="hover:text-amber-300">
                   Cake Stack Game
                 </Link>
+                <Link href="/about" className="hover:text-amber-300">
+                  About
+                </Link>
                 <Link href="/privacy" className="hover:text-amber-300">
                   Privacy
                 </Link>

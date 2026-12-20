@@ -8,6 +8,7 @@ import {
 } from "@/components/AdventSections";
 import { StringLights } from "@/components/StringLights";
 import { WishActionButtons } from "@/components/WishActionButtons";
+import { WishFinderGenerator } from "@/components/WishFinderGenerator";
 import { HOME_FAQS, WISH_CATEGORIES } from "@/data/wishes";
 
 export const metadata: Metadata = {
@@ -36,17 +37,17 @@ export const metadata: Metadata = {
 
 const GROUP_STYLES = {
   recipient: {
-    badge: "Recipient",
+    badge: "Recipient • Card & Text",
     badgeClass: "bg-orange-100 text-orange-800",
     borderClass: "border-l-4 border-l-orange-500",
   },
   tone: {
-    badge: "Tone & Style",
+    badge: "Tone & Style • Social & Card",
     badgeClass: "bg-amber-100 text-amber-800",
     borderClass: "border-l-4 border-l-amber-500",
   },
   scenario: {
-    badge: "Moment",
+    badge: "Moment • Tailored",
     badgeClass: "bg-emerald-100 text-emerald-800",
     borderClass: "border-l-4 border-l-emerald-500",
   },
@@ -239,6 +240,9 @@ export default function HomePage() {
           </div>
         </details>
       </section>
+
+      {/* Instant Wish Finder & Personalizer (GEO + User Utility) */}
+      <WishFinderGenerator />
 
       {/* First 10 Wish Categories (immediately starts with Birthday Wishes for a Friend) */}
       <div className="space-y-6">{firstTenCategories.map(renderCategoryCard)}</div>
