@@ -8,6 +8,11 @@ export const metadata: Metadata = {
   title: "Birthday Wishes: 320 Happy Birthday Wishes to Copy",
   description:
     "Need happy birthday wishes? Copy 320 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
+  verification: {
+    other: {
+      "msvalidate.01": "392A3442DA9029F00CAA22CE9107A689",
+    },
+  },
   icons: {
     icon: "/favicon.svg",
     apple: "/images/hero-celebration.jpg",
