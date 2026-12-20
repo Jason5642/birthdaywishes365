@@ -51,6 +51,9 @@ export default function RootLayout({
               <Link href="/birthday-prayer" className="text-slate-200 transition hover:text-amber-300">
                 Prayers
               </Link>
+              <Link href="/plane" className="text-slate-200 transition hover:text-amber-300">
+                ✈️ Paper Plane
+              </Link>
               <Link href="/game" className="text-slate-200 transition hover:text-amber-300">
                 🎂 Cake Game
               </Link>
@@ -84,6 +87,9 @@ export default function RootLayout({
                 </Link>
                 <Link href="/surprise" className="hover:text-amber-300">
                   Gift Wall Maker
+                </Link>
+                <Link href="/plane" className="hover:text-amber-300">
+                  Paper Plane Wish
                 </Link>
                 <Link href="/game" className="hover:text-amber-300">
                   Cake Stack Game

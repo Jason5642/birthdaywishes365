@@ -127,35 +127,63 @@ export default function HomePage() {
         }}
       />
 
-      {/* Above-the-fold: H1 + Intro + 1-line Gift Wall link */}
-      <section className="space-y-3">
-        <h1 className="font-serif-editorial text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
-          Birthday Wishes — 320 Happy Birthday Wishes to Copy
-        </h1>
-        <p className="max-w-3xl text-base leading-relaxed text-stone-700">
-          Need happy birthday wishes that sound like you? Here are 320 birthday wishes for friends,
-          sisters, coworkers, daughters, and more—organized by recipient, tone, and moment. Tap{" "}
-          <strong>Copy</strong> to paste anywhere, click <strong>Card</strong> to export a PNG image, or
-          browse{" "}
-          <Link
-            href="/birthday-prayer"
-            className="font-medium text-orange-700 underline hover:text-orange-800"
-          >
-            birthday prayers and blessings
-          </Link>
-          .
-        </p>
-        <p className="text-sm">
-          <Link
-            href="/surprise"
-            className="inline-flex items-center font-semibold text-rose-700 hover:text-rose-800 hover:underline"
-          >
-            🎁 Create a 12-Box Gift Wall (Free) →
-          </Link>
-        </p>
+      {/* Above-the-fold: Clean, high-contrast visual header + immediate wishes below */}
+      <section className="rounded-2xl border border-stone-200/90 bg-white p-5 shadow-sm sm:p-7">
+        <div className="grid items-center gap-6 md:grid-cols-12">
+          <div className="space-y-3 md:col-span-8">
+            <h1 className="font-serif-editorial text-3xl font-bold tracking-tight text-stone-900 sm:text-4xl">
+              Birthday Wishes — 320 Happy Birthday Wishes to Copy
+            </h1>
+            <p className="text-base leading-relaxed text-stone-700">
+              Need happy birthday wishes that sound like you? Here are 320 birthday wishes for friends,
+              sisters, coworkers, daughters, and more—organized by recipient, tone, and moment. Tap{" "}
+              <strong>Copy</strong> to paste anywhere, click <strong>Card</strong> for an artistic PNG
+              card, or browse{" "}
+              <Link
+                href="/birthday-prayer"
+                className="font-medium text-orange-700 underline hover:text-orange-800"
+              >
+                birthday prayers and blessings
+              </Link>
+              .
+            </p>
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <Link
+                href="/plane"
+                className="rounded-xl bg-gradient-to-r from-orange-600 to-rose-600 px-4 py-2 text-sm font-bold text-white shadow-sm transition hover:from-orange-500 hover:to-rose-500"
+              >
+                ✈️ Fold &amp; Fly a Paper Plane Wish →
+              </Link>
+              <Link
+                href="/surprise"
+                className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-sm font-bold text-rose-800 transition hover:bg-rose-100"
+              >
+                🎁 Create a 12-Box Gift Wall (Free) →
+              </Link>
+            </div>
+          </div>
+
+          <div className="hidden md:col-span-4 md:block">
+            <Link
+              href="/plane"
+              className="group block overflow-hidden rounded-xl border border-amber-200 bg-[#faf8f5] shadow-xs transition hover:shadow-md"
+            >
+              <img
+                src="/images/hero-celebration.jpg"
+                width={1200}
+                height={675}
+                alt="Illustrated birthday cake, glowing candles, and envelope"
+                className="h-44 w-full object-cover transition duration-300 group-hover:scale-105"
+              />
+              <p className="bg-amber-50 px-3 py-1.5 text-center text-xs font-bold text-amber-900">
+                ✨ Click &ldquo;Card&rdquo; on any wish or fly a Paper Plane →
+              </p>
+            </Link>
+          </div>
+        </div>
 
         {/* Compact collapsible Jump-to Directory */}
-        <details className="rounded-xl border border-stone-200/90 bg-[#fdfbf7] px-4 py-2.5 text-sm shadow-xs">
+        <details className="mt-4 rounded-xl border border-stone-200/90 bg-[#fdfbf7] px-4 py-2.5 text-sm">
           <summary className="cursor-pointer font-semibold text-stone-800">
             Jump to a Category (40 Collections · 320 Wishes)
           </summary>
