@@ -30,28 +30,28 @@ const PREMIUM_THEMES: {
   desc: string;
   boardClass: string;
 }[] = [
-  {
-    id: "golden",
-    icon: "✨",
-    name: "Golden Glow",
-    desc: "Warm gold foil & shimmer",
-    boardClass: "preview-golden",
-  },
-  {
-    id: "neon",
-    icon: "🌌",
-    name: "Neon Party",
-    desc: "Electric cyan & violet glow",
-    boardClass: "preview-neon",
-  },
-  {
-    id: "fireworks",
-    icon: "🎆",
-    name: "Fireworks",
-    desc: "Festive coral & spark pulse",
-    boardClass: "preview-fireworks",
-  },
-];
+    {
+      id: "golden",
+      icon: "✨",
+      name: "Golden Glow",
+      desc: "Warm gold foil & shimmer",
+      boardClass: "preview-golden",
+    },
+    {
+      id: "neon",
+      icon: "🌌",
+      name: "Neon Party",
+      desc: "Electric cyan & violet glow",
+      boardClass: "preview-neon",
+    },
+    {
+      id: "fireworks",
+      icon: "🎆",
+      name: "Fireworks",
+      desc: "Festive coral & spark pulse",
+      boardClass: "preview-fireworks",
+    },
+  ];
 
 function getNextBirthdayYmd(birthdate: string): string {
   const parts = birthdate.split("-");
@@ -157,7 +157,7 @@ export function GiftWallApp() {
       streamRef.current = null;
     }
     if (audioCtxRef.current) {
-      audioCtxRef.current.close().catch(() => {});
+      audioCtxRef.current.close().catch(() => { });
       audioCtxRef.current = null;
     }
     setMicActive(false);
@@ -529,9 +529,8 @@ export function GiftWallApp() {
             )}
 
             <div
-              className={`rounded-2xl border-2 ${theme.boardBorder} ${theme.boardBg} ${
-                activePremium ? activePremium.boardClass : ""
-              } p-4 shadow-2xl transition-all sm:p-5`}
+              className={`rounded-2xl border-2 ${theme.boardBorder} ${theme.boardBg} ${activePremium ? activePremium.boardClass : ""
+                } p-4 shadow-2xl transition-all sm:p-5`}
             >
               <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 sm:gap-3.5">
                 {Array.from({ length: 12 }).map((_, index) => {
@@ -630,22 +629,20 @@ export function GiftWallApp() {
                     <button
                       type="button"
                       onClick={() => setRevealMode("birthday")}
-                      className={`cursor-pointer rounded-xl border px-2 py-2 text-xs font-semibold transition ${
-                        revealMode === "birthday"
+                      className={`cursor-pointer rounded-xl border px-2 py-2 text-xs font-semibold transition ${revealMode === "birthday"
                           ? "border-rose-600 bg-rose-50 text-rose-800 ring-1 ring-rose-600"
                           : "border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
-                      }`}
+                        }`}
                     >
                       🎂 Birthday Unwrap
                     </button>
                     <button
                       type="button"
                       onClick={() => setRevealMode("week")}
-                      className={`cursor-pointer rounded-xl border px-2 py-2 text-xs font-semibold transition ${
-                        revealMode === "week"
+                      className={`cursor-pointer rounded-xl border px-2 py-2 text-xs font-semibold transition ${revealMode === "week"
                           ? "border-rose-600 bg-rose-50 text-rose-800 ring-1 ring-rose-600"
                           : "border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
-                      }`}
+                        }`}
                     >
                       📅 7-Day Birthday Week
                     </button>
@@ -660,11 +657,10 @@ export function GiftWallApp() {
                         key={styleKey}
                         type="button"
                         onClick={() => setBoardStyle(styleKey)}
-                        className={`cursor-pointer rounded-xl border px-2 py-2 text-xs font-semibold transition ${
-                          boardStyle === styleKey
+                        className={`cursor-pointer rounded-xl border px-2 py-2 text-xs font-semibold transition ${boardStyle === styleKey
                             ? "border-rose-600 bg-rose-50 text-rose-800 ring-1 ring-rose-600"
                             : "border-stone-300 bg-white text-stone-700 hover:bg-stone-50"
-                        }`}
+                          }`}
                       >
                         {BOARD_THEMES[styleKey].label}
                       </button>
@@ -702,8 +698,8 @@ export function GiftWallApp() {
                     {copiedInvite
                       ? "✓ Nudge Copied!"
                       : gifts.length < 12
-                      ? `Copy "${12 - gifts.length} left!" nudge`
-                      : "Copy share message"}
+                        ? `Copy "${12 - gifts.length} left!" nudge`
+                        : "Copy share message"}
                   </button>
                 </div>
               </div>
@@ -737,11 +733,10 @@ export function GiftWallApp() {
                         <button
                           type="button"
                           onClick={() => setPremiumPreview(isPreviewing ? null : pt.id)}
-                          className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold transition ${
-                            isPreviewing
+                          className={`cursor-pointer rounded-lg border px-2.5 py-1 text-[11px] font-bold transition ${isPreviewing
                               ? "border-amber-600 bg-amber-500 text-white"
                               : "border-stone-300 bg-white text-stone-800 hover:bg-stone-50"
-                          }`}
+                            }`}
                         >
                           {isPreviewing ? "Active" : "Preview"}
                         </button>
@@ -818,7 +813,7 @@ export function GiftWallApp() {
             <div className="text-center text-xs text-slate-300">
               Need inspiration? Browse{" "}
               <Link href="/" className="font-semibold text-amber-300 underline hover:text-amber-200">
-                296 Note Ideas
+                320 Note Ideas
               </Link>{" "}
               · Waiting for friends? Play{" "}
               <Link href="/game" className="font-semibold text-amber-300 underline hover:text-amber-200">
@@ -909,11 +904,10 @@ export function GiftWallApp() {
                       key={t}
                       type="button"
                       onClick={() => setNewTone(t)}
-                      className={`cursor-pointer rounded-lg border py-1.5 text-xs font-semibold capitalize ${
-                        newTone === t
+                      className={`cursor-pointer rounded-lg border py-1.5 text-xs font-semibold capitalize ${newTone === t
                           ? "border-rose-600 bg-rose-50 text-rose-800"
                           : "border-stone-300 bg-white text-stone-700"
-                      }`}
+                        }`}
                     >
                       {t}
                     </button>

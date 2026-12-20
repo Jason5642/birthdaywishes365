@@ -16,6 +16,14 @@ export const metadata: Metadata = {
       "Copy 45+ heartfelt birthday prayers and blessings for friends, family, and loved ones far away.",
     url: "/birthday-prayer",
     type: "website",
+    images: [
+      {
+        url: "https://birthdaywishes365.com/images/prayer-candles.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Birthday Prayer — 45+ Blessings & Prayers to Share",
+      },
+    ],
   },
 };
 
@@ -66,6 +74,8 @@ export default function BirthdayPrayerPage() {
             <div className="overflow-hidden rounded-xl border border-stone-200 bg-[#faf8f5]">
               <img
                 src="/images/prayer-candles.jpg"
+                width={1200}
+                height={800}
                 alt="Serene editorial watercolor illustration of glowing golden candles and olive leaves"
                 className="h-auto w-full object-cover"
               />
@@ -134,7 +144,7 @@ export default function BirthdayPrayerPage() {
         <p className="mt-5 text-sm text-stone-600">
           Looking for funny, short, or casual messages instead? Head back to{" "}
           <Link href="/" className="font-medium text-orange-700 underline hover:text-orange-800">
-            290+ Birthday Wishes
+            320 Birthday Wishes
           </Link>
           .
         </p>

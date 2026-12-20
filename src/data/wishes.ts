@@ -322,6 +322,57 @@ export const WISH_CATEGORIES: WishCategory[] = [
     ],
   },
   {
+    id: "birthday-wishes-for-a-daughter-from-mom",
+    group: "recipient",
+    title: "Birthday Wishes for a Daughter from Mom",
+    intro:
+      "Share tender birthday wishes for a daughter from mom that celebrate every season you have walked together.",
+    wishes: [
+      "From your very first breath to the remarkable woman you are today, being your mom is my greatest honor.",
+      "No matter how old you grow, you will always be the sweet little girl who changed my world forever. Have a radiant day!",
+      "Wishing my dear daughter a year of gentle mornings, bold dreams, and the quiet confidence that you are deeply loved.",
+      "Watching you navigate life with grace and kindness fills this mom's heart with endless pride.",
+      "May this new year bring you health, laughter, and every joy I have prayed over your life since day one.",
+      "Thank you for our late-night talks, your warm hugs, and the bright spirit you bring into my life every single week.",
+      "Whenever the world feels heavy, remember you always have a safe home in your mom's arms. Celebrate big today!",
+      "Here is to another year of watching you shine—stay kind, stay brave, and never forget how cherished you are.",
+    ],
+  },
+  {
+    id: "birthday-wishes-for-a-daughter-in-law",
+    group: "recipient",
+    title: "Birthday Wishes for a Daughter-in-Law",
+    intro:
+      "Welcome her warmth into the family with thoughtful birthday wishes for a daughter-in-law that feel genuine and appreciative.",
+    wishes: [
+      "We gained so much more than a daughter-in-law when you joined our family—we gained a true blessing. Have a wonderful day!",
+      "Thank you for the love, patience, and warmth you bring into our family every single year. Wishing you endless joy!",
+      "May this new chapter bring you strong health, exciting milestones, and plenty of moments to relax and feel spoiled.",
+      "Seeing how happy you make our family fills our hearts with gratitude. Wishing you the brightest celebration today!",
+      "You carry so much grace and kindness in everything you do. Hope your special day is as lovely as you are.",
+      "Sending warm hugs and heartfelt wishes to a daughter-in-law we truly adore—may this year exceed every hope!",
+      "Thank you for every thoughtful gesture, shared meal, and bright smile you bring to our gatherings.",
+      "Here is to another wonderful trip around the sun filled with peace, laughter, and sweet family memories.",
+    ],
+  },
+  {
+    id: "birthday-wishes-for-a-dear-friend",
+    group: "recipient",
+    title: "Birthday Wishes for a Dear Friend",
+    intro:
+      "Send sincere birthday wishes for a dear friend when you want to honor years of trust, kindness, and steady companionship.",
+    wishes: [
+      "To a dear friend who brings calm and clarity wherever they go—wishing you a peaceful and joy-filled year ahead.",
+      "Good friends are rare, and a dear friend like you is a lifelong treasure. May today bring you endless reasons to smile!",
+      "Thank you for every honest conversation, quiet encouragement, and memory we have built over the years.",
+      "May this new year reward your generosity with good health, steady peace, and bright new opportunities.",
+      "Even when life keeps us busy, knowing you are in my corner means the world to me. Celebrate well today!",
+      "Wishing my dear friend a day of simple pleasures, favorite food, and warmth from everyone who loves you.",
+      "Your kindness leaves a lasting mark on everyone lucky enough to know you. Have a truly memorable celebration!",
+      "Cheers to another year of genuine friendship, shared laughter, and dreams coming quietly into bloom.",
+    ],
+  },
+  {
     id: "birthday-wishes-for-a-nephew",
     group: "recipient",
     title: "Birthday Wishes for a Nephew",
@@ -546,11 +597,11 @@ export const WISH_CATEGORIES: WishCategory[] = [
     ],
   },
   {
-    id: "birthday-bible-verses",
+    id: "birthday-wishes-bible-verses",
     group: "tone",
-    title: "Birthday Bible Verses",
+    title: "Birthday Wishes Bible Verses",
     intro:
-      "Pair your message with timeless scripture using these comforting birthday Bible verses for cards, texts, and family notes.",
+      "Pair your message with timeless scripture using these comforting birthday wishes Bible verses for cards, texts, and family notes.",
     wishes: [
       "\"The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you.\" — Numbers 6:24-25",
       "\"This is the day that the Lord has made; let us rejoice and be glad in it.\" — Psalm 118:24",

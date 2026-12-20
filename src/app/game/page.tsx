@@ -5,6 +5,10 @@ export const metadata: Metadata = {
   title: "Birthday Cake Stack: Free Party Mini-Game",
   description:
     "Play Birthday Cake Stack right in your browser! Drop layers with perfect timing, build a towering birthday cake, and challenge your friends.",
+  robots: {
+    index: false,
+    follow: true,
+  },
   alternates: {
     canonical: "/game",
   },

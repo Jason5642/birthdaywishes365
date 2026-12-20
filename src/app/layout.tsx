@@ -5,11 +5,22 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://birthdaywishes365.com"),
-  title: "Birthday Wishes: 290+ Messages to Copy & Share",
+  title: "Birthday Wishes: 320 Happy Birthday Wishes to Copy",
   description:
-    "Need heartfelt birthday wishes? Copy 290+ funny, short, touching, and faith-filled birthday messages for friends, family, and coworkers in one tap.",
+    "Need happy birthday wishes? Copy 320 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
+  icons: {
+    icon: "/favicon.svg",
+    apple: "/images/hero-celebration.jpg",
+  },
   openGraph: {
-    images: ["/images/hero-celebration.jpg"],
+    images: [
+      {
+        url: "https://birthdaywishes365.com/images/hero-celebration.jpg",
+        width: 1200,
+        height: 630,
+        alt: "BirthdayWishes365 — 320 Happy Birthday Wishes to Copy",
+      },
+    ],
   },
 };
 
@@ -61,7 +72,7 @@ export default function RootLayout({
               <div>
                 <p className="font-serif-editorial text-sm font-bold text-white">BirthdayWishes365</p>
                 <p className="mt-1 text-slate-400">
-                  Free interactive birthday gift walls &amp; 340+ original wishes to copy. No apps, no sign-up.
+                  Free interactive birthday gift walls &amp; 320+ original wishes to copy. No apps, no sign-up.
                 </p>
               </div>
               <div className="flex flex-wrap gap-4 font-semibold text-slate-200">

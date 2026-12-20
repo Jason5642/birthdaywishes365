@@ -149,7 +149,7 @@ export function WhyPeopleLoveItSection() {
     {
       icon: "🖼️",
       title: "One-tap PNG card maker",
-      desc: "Turn any of the 296 wishes below into a 1080×1080 designer card ready for Instagram or WhatsApp.",
+      desc: "Turn any of the 320 wishes below into a 1080×1080 designer card ready for Instagram or WhatsApp.",
     },
     {
       icon: "🕯️",
