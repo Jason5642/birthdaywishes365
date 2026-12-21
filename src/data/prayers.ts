@@ -67,7 +67,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-husband",
     title: "Birthday Prayer for a Husband",
     intro:
-      "Pray strength and peace over him with these supportive blessings for your husband.",
+      "When you want a sincere prayer for my husband on his birthday, speak strength, wisdom, and peace over his year ahead.",
     prayers: [
       "Lord, thank You for my husband's steady love and hard work. Bless his new year with good health, wisdom, and well-earned peace.",
       "Father, strengthen my husband's hands in his daily work, calm his mind in busy seasons, and keep joy alive in our home.",
@@ -126,6 +126,32 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
       "God, let them feel every ounce of love and prayer crossing the distance toward them on their special day.",
       "Heavenly Father, strengthen their heart when homesickness visits, and bless the path You have placed beneath their feet.",
       "Lord, keep them healthy, hopeful, and protected until the day we get to celebrate together in person again.",
+    ],
+  },
+  {
+    id: "prayer-for-the-birthday-celebrant",
+    title: "Prayer for the Birthday Celebrant",
+    intro:
+      "Lift up the guest of honor with a warm prayer for the birthday celebrant during a toast, church gathering, or family dinner.",
+    prayers: [
+      "Lord, thank You for the life of our birthday celebrant today. Crown their new year with strong health, steady joy, and clear purpose.",
+      "Father, bless the celebrant as they step into a brand-new age—guide every decision, protect their home, and surround them with true friends.",
+      "God, we celebrate Your faithfulness in the life of today's celebrant. Pour peace over their heart and fresh energy over their work.",
+      "Heavenly Father, grant the birthday celebrant restful nights, bright mornings, and abundant grace for every chapter ahead.",
+      "Lord, thank You for every year You have carried our celebrant—may this next year overflow with answered prayers and quiet gratitude.",
+    ],
+  },
+  {
+    id: "birthday-prayer-wishes-for-a-friend",
+    title: "Birthday Prayer Wishes for a Friend",
+    intro:
+      "Send thoughtful birthday prayer wishes for a friend that blend warm celebration with sincere faith and encouragement.",
+    prayers: [
+      "Wishing you a joyful celebration and praying that God's peace, favor, and kindness follow you into every room this year, my friend.",
+      "Happy birthday! Praying that the Lord strengthens your heart, blesses your work, and surrounds you with loyal friendship all year long.",
+      "May God answer the quiet prayers you carry and turn this new year into your brightest season yet, dear friend.",
+      "Sending warm birthday prayer wishes for strong health, calm mornings, and unexpected blessings at every turn.",
+      "Thankful to walk through life with a friend like you—may the Lord guard your steps and multiply your joy today and always.",
     ],
   },
 ];

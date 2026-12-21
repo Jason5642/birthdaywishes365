@@ -717,7 +717,7 @@ export function SurpriseApp() {
       <div className="mt-6 border-t border-stone-200 pt-4 text-xs text-stone-500">
         Need more inspiration for your message? Browse{" "}
         <Link href="/" className="font-medium text-orange-700 underline hover:text-orange-800">
-          290+ ready-to-copy birthday wishes
+          352 ready-to-copy birthday wishes
         </Link>{" "}
         or{" "}
         <Link

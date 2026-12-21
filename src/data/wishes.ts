@@ -394,7 +394,7 @@ export const WISH_CATEGORIES: WishCategory[] = [
     group: "recipient",
     title: "Birthday Wishes for a Brother-in-Law",
     intro:
-      "Send friendly, upbeat notes for a brother-in-law that balance humor and genuine family appreciation.",
+      "Send a friendly birthday message to brother in law that balances humor and genuine family appreciation.",
     wishes: [
       "Glad to have you as part of the family—thanks for the great humor and always lending a hand. Happy birthday!",
       "Hope today brings good food, zero projects, and plenty of time to relax and celebrate!",

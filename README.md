@@ -25,7 +25,11 @@ bun run build
 - `/happy-birthday-wishes-lines` (`happy birthday wishes lines`, KD 37.6)
 - `/short-birthday-wishes` (`short birthday wishes`, KD 38.8)
 
-### Batch 3 (KD 40–50)
+### Batch 3 (KD 40–50 & Trend Candidates)
+- `heart-touching-birthday-wishes-for-daughter-from-mother` (merged with `birthday-wishes-for-daughter-from-mom`, both phrases covered)
+- `happy-60th-birthday-wishes`
+- `thank-you-for-the-birthday-wishes-quotes`
+- `happy-50th-birthday-wishes`
 - `birthday-wishes-daughter-in-law` (41.0)
 - `birthday-wishes-dear-friend` (41.8)
 - `birthday-wishes-for-coworker` (41.9)
