@@ -501,7 +501,7 @@ export function CakeStackGame() {
                   href="/"
                   className="rounded-xl border border-stone-300 bg-white px-4 py-2 text-center text-xs font-semibold text-stone-800 hover:bg-stone-50"
                 >
-                  Browse 320 Birthday Wishes
+                  Browse 352 Birthday Wishes
                 </Link>
               </div>
             </div>

@@ -813,7 +813,7 @@ export function GiftWallApp() {
             <div className="text-center text-xs text-slate-300">
               Need inspiration? Browse{" "}
               <Link href="/" className="font-semibold text-amber-300 underline hover:text-amber-200">
-                320 Note Ideas
+                352 Note Ideas
               </Link>{" "}
               · Waiting for friends? Play{" "}
               <Link href="/game" className="font-semibold text-amber-300 underline hover:text-amber-200">

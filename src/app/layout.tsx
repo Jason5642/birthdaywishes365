@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Script from "next/script";
+import { PvuvAnalytics } from "@/components/PvuvAnalytics";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://birthdaywishes365.com"),
-  title: "Birthday Wishes: 320 Happy Birthday Wishes to Copy",
+  title: "Birthday Wishes: 352 Happy Birthday Wishes to Copy",
   description:
-    "Need happy birthday wishes? Copy 320 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
+    "Need happy birthday wishes? Copy 352 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
   verification: {
     other: {
       "msvalidate.01": "392A3442DA9029F00CAA22CE9107A689",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: "/favicon.svg",
-    apple: "/images/hero-celebration.jpg",
+    apple: "/apple-touch-icon.png",
   },
   openGraph: {
     images: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "https://birthdaywishes365.com/images/hero-celebration.jpg",
         width: 1200,
         height: 630,
-        alt: "BirthdayWishes365 — 320 Happy Birthday Wishes to Copy",
+        alt: "BirthdayWishes365 — 352 Happy Birthday Wishes to Copy",
       },
     ],
   },
@@ -39,8 +39,9 @@ export default function RootLayout({
     "@type": "WebSite",
     name: "BirthdayWishes365",
     url: "https://birthdaywishes365.com",
+    dateModified: "2026-12-21",
     description:
-      "320+ original happy birthday wishes, 45+ birthday prayers, free artistic PNG card maker, and interactive 12-box birthday gift wall.",
+      "352 original happy birthday wishes, 45+ birthday prayers, free artistic PNG card maker, and interactive 12-box birthday gift wall.",
   };
 
   return (
@@ -66,16 +67,13 @@ export default function RootLayout({
               className="flex items-center gap-3 text-xs font-semibold sm:gap-5 sm:text-sm"
             >
               <Link href="/" className="text-slate-200 transition hover:text-amber-300">
-                Note Ideas
+                Wishes
               </Link>
               <Link href="/birthday-prayer" className="text-slate-200 transition hover:text-amber-300">
                 Prayers
               </Link>
-              <Link href="/plane" className="text-slate-200 transition hover:text-amber-300">
-                ✈️ Paper Plane
-              </Link>
-              <Link href="/game" className="text-slate-200 transition hover:text-amber-300">
-                🎂 Cake Game
+              <Link href="/about" className="text-slate-200 transition hover:text-amber-300">
+                About
               </Link>
               <Link
                 href="/surprise"
@@ -95,7 +93,7 @@ export default function RootLayout({
               <div>
                 <p className="font-serif-editorial text-sm font-bold text-white">BirthdayWishes365</p>
                 <p className="mt-1 text-slate-400">
-                  Free interactive birthday gift walls &amp; 320+ original wishes to copy. No apps, no sign-up.
+                  Free interactive birthday gift walls &amp; 352 original wishes to copy. No apps, no sign-up.
                 </p>
               </div>
               <div className="flex flex-wrap gap-4 font-semibold text-slate-200">
@@ -137,12 +135,7 @@ export default function RootLayout({
           </div>
         </footer>
 
-        <Script
-          src="https://www.pvuv.ai/f.js"
-          data-site="BBopefzu"
-          data-api="https://in.pvuv.ai"
-          strategy="afterInteractive"
-        />
+        <PvuvAnalytics />
       </body>
     </html>
   );

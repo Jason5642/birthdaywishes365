@@ -1294,7 +1294,7 @@ export function PaperPlaneGame() {
                   ✈️ Fold a New Plane
                 </button>
                 <Link href="/" className="text-stone-600 hover:underline">
-                  Browse 320 Wishes
+                  Browse 352 Wishes
                 </Link>
               </div>
             </div>

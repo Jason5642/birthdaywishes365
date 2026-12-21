@@ -4,7 +4,7 @@
 
 ## Core Pages & Tools
 
-- [Personalized Birthday Wish Generator & 320+ Wishes Hub](https://birthdaywishes365.com/): Interactive Wish Finder & Personalizer (inputs: recipient, tone, personality, length Short/Medium/Long, name, age, shared memory -> generates 3 distinct versions with Copy, WhatsApp share, and PNG Card export) plus 40 categorized collections organized by recipient, tone, and moment.
+- [Personalized Birthday Wish Generator & 352 Wishes Hub](https://birthdaywishes365.com/): Interactive Wish Finder & Personalizer (inputs: recipient, tone, personality, length Short/Medium/Long, name, age, shared memory -> generates 3 distinct versions with Copy, WhatsApp share, and PNG Card export) plus 44 categorized collections (352 wishes) organized by recipient, tone, and moment.
 - [45+ Birthday Prayers & Blessings](https://birthdaywishes365.com/birthday-prayer): 9 categorized prayer collections for friends, daughters, sons, wives, husbands, mothers, fathers, short blessings, and loved ones far away.
 - [12-Box Birthday Gift Wall & Candle Surprise](https://birthdaywishes365.com/surprise): Free collaborative 12-box virtual gift wall where friends hide wishes or roasts via one shareable URL without signing up, paired with microphone/touch candle-blowing and "The Birthday Times" retro newspaper generator.
 - [About & Editorial Guidelines](https://birthdaywishes365.com/about): Editorial review process, tone differentiation standards, scripture attribution, and zero-database Gift Wall privacy model.

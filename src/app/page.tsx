@@ -12,16 +12,16 @@ import { WishFinderGenerator } from "@/components/WishFinderGenerator";
 import { HOME_FAQS, WISH_CATEGORIES } from "@/data/wishes";
 
 export const metadata: Metadata = {
-  title: "Birthday Wishes: 320 Happy Birthday Wishes to Copy",
+  title: "Birthday Wishes: 352 Happy Birthday Wishes to Copy",
   description:
-    "Need happy birthday wishes? Copy 320 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
+    "Need happy birthday wishes? Copy 352 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Birthday Wishes: 320 Happy Birthday Wishes to Copy",
+    title: "Birthday Wishes: 352 Happy Birthday Wishes to Copy",
     description:
-      "Need happy birthday wishes? Copy 320 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
+      "Need happy birthday wishes? Copy 352 funny, short, touching and faith-filled birthday messages for friends, family and coworkers in one tap.",
     url: "/",
     type: "website",
     images: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
         url: "https://birthdaywishes365.com/images/hero-celebration.jpg",
         width: 1200,
         height: 630,
-        alt: "Birthday Wishes: 320 Happy Birthday Wishes to Copy",
+        alt: "Birthday Wishes: 352 Happy Birthday Wishes to Copy",
       },
     ],
   },
@@ -82,6 +82,7 @@ export default function HomePage() {
       <section
         key={category.id}
         id={category.id}
+        data-category-title={category.title}
         className={`flex scroll-mt-20 flex-col rounded-2xl border border-stone-200/90 bg-[#fdfbf7] p-5 shadow-xs sm:p-6 ${style.borderClass}`}
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -106,12 +107,9 @@ export default function HomePage() {
 
         <ul className="mt-4 divide-y divide-stone-200/70">
           {category.wishes.map((wish, idx) => (
-            <li
-              key={idx}
-              className="flex flex-col justify-between gap-2.5 py-3 first:pt-1 last:pb-1 sm:flex-row sm:items-center sm:gap-3"
-            >
-              <p className="text-sm leading-relaxed text-stone-800">{wish}</p>
-              <WishActionButtons text={wish} categoryTitle={category.title} />
+            <li key={idx} className="wr">
+              <p className="wt">{wish}</p>
+              <WishActionButtons />
             </li>
           ))}
         </ul>
@@ -134,13 +132,13 @@ export default function HomePage() {
           <div className="grid items-center gap-8 lg:grid-cols-12">
             <div className="space-y-4 lg:col-span-6">
               <span className="inline-block rounded-full bg-orange-100 px-3 py-1 text-xs font-bold text-orange-800">
-                320+ Wishes • AI Personalizer • Free Gift Wall &amp; Cards
+                352 Wishes • AI Personalizer • Free Gift Wall &amp; Cards
               </span>
               <h1 className="font-serif-editorial text-3xl font-bold tracking-tight text-stone-900 sm:text-5xl">
-                Birthday Wishes — 320 Happy Birthday Wishes to Copy
+                Birthday Wishes — 352 Happy Birthday Wishes to Copy
               </h1>
               <p className="text-base leading-relaxed text-stone-700">
-                Need happy birthday wishes that sound like you? Find, personalize, and copy 320
+                Need happy birthday wishes that sound like you? Find, personalize, and copy 352
                 messages for friends, sisters, coworkers, and family—export cute cartoon animal PNG
                 cards, fly a paper plane wish, or browse{" "}
                 <Link
@@ -151,6 +149,7 @@ export default function HomePage() {
                 </Link>
                 .
               </p>
+              <p className="text-xs text-stone-500">Last updated: December 21, 2026</p>
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <a
                   href="#wish-generator"
@@ -228,7 +227,7 @@ export default function HomePage() {
           {/* Compact collapsible Jump-to Directory */}
           <details className="mt-6 rounded-xl border border-stone-200/90 bg-white/90 px-4 py-2.5 text-sm shadow-xs">
             <summary className="cursor-pointer font-semibold text-stone-800">
-              Jump to a Category (40 Collections · 320 Wishes)
+              Jump to a Category (44 Collections · 352 Wishes)
             </summary>
             <div className="mt-3 grid gap-4 border-t border-stone-200/70 pt-3 md:grid-cols-3">
               <div>
@@ -291,14 +290,14 @@ export default function HomePage() {
           <WishFinderGenerator />
         </div>
 
-        {/* First 10 Categories in 2-Column Wide Grid */}
-        <div className="grid gap-6 lg:grid-cols-2">
-          {firstTenCategories.map(renderCategoryCard)}
-        </div>
-
-        {/* Remaining 30 Categories in 2-Column Wide Grid */}
-        <div className="grid gap-6 lg:grid-cols-2">
-          {remainingCategories.map(renderCategoryCard)}
+        {/* First 10 + Remaining 34 Categories */}
+        <div className="space-y-6">
+          <div className="grid gap-6 lg:grid-cols-2">
+            {firstTenCategories.map(renderCategoryCard)}
+          </div>
+          <div className="grid gap-6 lg:grid-cols-2">
+            {remainingCategories.map(renderCategoryCard)}
+          </div>
         </div>
 
         {/* Interactive Gift Wall Showcase + 3 Advent Sections */}
@@ -308,7 +307,7 @@ export default function HomePage() {
             <div className="grid items-center gap-8 px-6 pb-8 pt-2 md:grid-cols-12 md:px-8">
               <div className="space-y-4 md:col-span-7">
                 <span className="inline-block rounded-full bg-amber-400/20 px-3 py-1 text-xs font-bold text-amber-300">
-                  320 Note Ideas • 12-Box Gift Wall Maker
+                  352 Note Ideas • 12-Box Gift Wall Maker
                 </span>
                 <h2 className="font-serif-editorial text-2xl font-bold tracking-tight text-white sm:text-3xl">
                   Wrap Wishes Into an Interactive 12-Box Gift Wall

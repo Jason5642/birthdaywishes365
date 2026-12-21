@@ -15,7 +15,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-friend",
     title: "Birthday Prayer for a Friend",
     intro:
-      "Lift up someone you cherish with a sincere birthday prayer for a friend asking for peace, health, and steady joy.",
+      "Lift up someone you cherish with this sincere prayer asking for peace, health, and steady joy.",
     prayers: [
       "Lord, thank You for the gift of my friend's life. Bless their new year with clear direction, restful sleep, and quiet joy in every season.",
       "Father, surround my friend with loyal people, open doors of honest opportunity, and guard their heart with lasting peace today and always.",
@@ -28,7 +28,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-daughter",
     title: "Birthday Prayer for a Daughter",
     intro:
-      "Cover her steps in grace with a loving birthday prayer for a daughter seeking wisdom, courage, and protection.",
+      "Cover her steps in grace with this loving blessing seeking wisdom, courage, and protection.",
     prayers: [
       "Lord, thank You for entrusting us with our daughter. Shield her path, strengthen her confidence, and fill her year with joyful purpose.",
       "Father, bless our daughter with discerning wisdom, genuine friendships, and a spirit that stays kind and courageous wherever she goes.",
@@ -41,7 +41,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-son",
     title: "Birthday Prayer for a Son",
     intro:
-      "Speak strength and integrity over his future with a heartfelt birthday prayer for a son.",
+      "Speak strength and integrity over his future with these heartfelt blessings for your son.",
     prayers: [
       "Lord, thank You for the blessing of our son. Grant him steady courage, clear focus, and a heart anchored in kindness and truth.",
       "Father, protect our son in every journey this year, prosper his honest work, and surround him with wise, encouraging mentors.",
@@ -54,7 +54,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-wife",
     title: "Birthday Prayer for a Wife",
     intro:
-      "Honor your life partner with a tender birthday prayer for a wife asking for rest, joy, and abundant grace.",
+      "Honor your life partner with a tender blessing asking for rest, joy, and abundant grace.",
     prayers: [
       "Lord, thank You for my wonderful wife and the warmth she brings to our home. Bless her with deep rest, radiant health, and joy.",
       "Father, pour back into my wife all the patience, care, and love she gives so freely. Let this new year be gentle and deeply fulfilling for her.",
@@ -67,7 +67,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-husband",
     title: "Birthday Prayer for a Husband",
     intro:
-      "Pray strength and peace over him with a supportive birthday prayer for a husband.",
+      "Pray strength and peace over him with these supportive blessings for your husband.",
     prayers: [
       "Lord, thank You for my husband's steady love and hard work. Bless his new year with good health, wisdom, and well-earned peace.",
       "Father, strengthen my husband's hands in his daily work, calm his mind in busy seasons, and keep joy alive in our home.",
@@ -80,7 +80,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-mother",
     title: "Birthday Prayer for a Mother",
     intro:
-      "Give thanks for her lifelong care with a grateful birthday prayer for a mother.",
+      "Give thanks for her lifelong care with this grateful prayer for your mother.",
     prayers: [
       "Lord, thank You for my mother's sacrifices, prayers, and steady love. Bless her with strong health, comfort, and peaceful days.",
       "Father, surround my mother with joy today and let her feel the harvest of every seed of kindness she has planted in our family.",
@@ -93,7 +93,7 @@ export const PRAYER_CATEGORIES: PrayerCategory[] = [
     id: "birthday-prayer-for-a-father",
     title: "Birthday Prayer for a Father",
     intro:
-      "Ask for health, peace, and joy with a respectful birthday prayer for a father.",
+      "Ask for health, peace, and joy with this respectful blessing for your father.",
     prayers: [
       "Lord, thank You for my father's wisdom, patience, and steady provision. Bless his new year with strong health and deep peace.",
       "Father, grant my dad restful days, joyful family gatherings, and the quiet satisfaction of knowing how deeply he is appreciated.",

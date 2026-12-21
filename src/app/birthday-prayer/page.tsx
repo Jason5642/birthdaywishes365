@@ -64,10 +64,11 @@ export default function BirthdayPrayerPage() {
               health, and steady guidance in the year ahead. Copy any blessing below or click{" "}
               <strong>Card</strong> to save it as an image, or visit our{" "}
               <Link href="/" className="font-medium text-orange-700 underline hover:text-orange-800">
-                birthday wishes collection
+                352 birthday wishes
               </Link>{" "}
               for everyday messages.
             </p>
+            <p className="text-xs text-stone-500">Last updated: December 21, 2026</p>
           </div>
 
           <div className="md:col-span-5">
@@ -107,6 +108,7 @@ export default function BirthdayPrayerPage() {
           <section
             key={category.id}
             id={category.id}
+            data-category-title={category.title}
             className="scroll-mt-20 rounded-xl border border-stone-200 border-l-4 border-l-amber-500 bg-white p-5 shadow-xs sm:p-6"
           >
             <h2 className="font-serif-editorial text-xl font-bold text-stone-900 sm:text-2xl">
@@ -116,12 +118,9 @@ export default function BirthdayPrayerPage() {
 
             <ul className="mt-4 divide-y divide-stone-100">
               {category.prayers.map((prayer, idx) => (
-                <li
-                  key={idx}
-                  className="flex flex-col justify-between gap-3 py-3 first:pt-1 last:pb-1 sm:flex-row sm:items-center sm:gap-4"
-                >
-                  <p className="text-sm leading-relaxed text-stone-800 sm:text-[15px]">{prayer}</p>
-                  <WishActionButtons text={prayer} categoryTitle={category.title} />
+                <li key={idx} className="wr">
+                  <p className="wt">{prayer}</p>
+                  <WishActionButtons />
                 </li>
               ))}
             </ul>
@@ -144,7 +143,7 @@ export default function BirthdayPrayerPage() {
         <p className="mt-5 text-sm text-stone-600">
           Looking for funny, short, or casual messages instead? Head back to{" "}
           <Link href="/" className="font-medium text-orange-700 underline hover:text-orange-800">
-            320 Birthday Wishes
+            352 Birthday Wishes
           </Link>
           .
         </p>

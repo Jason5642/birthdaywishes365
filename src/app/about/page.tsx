@@ -41,7 +41,7 @@ export default function AboutPage() {
         <p>
           Every collection across our{" "}
           <Link href="/" className="text-orange-700 underline">
-            320+ birthday wishes
+            352+ birthday wishes
           </Link>{" "}
           and{" "}
           <Link href="/birthday-prayer" className="text-orange-700 underline">
