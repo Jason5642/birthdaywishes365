@@ -389,7 +389,14 @@ export default function HomePage() {
               <p className="font-bold text-stone-900">1. Match the Relationship</p>
               <p className="mt-1 text-xs leading-relaxed text-stone-600">
                 Keep coworker and boss notes warm and concise; save inside jokes, shared memories, and
-                teasing roasts for close friends and siblings.
+                teasing roasts for close friends and siblings, or share{" "}
+                <Link
+                  href="/birthday-prayer"
+                  className="font-semibold text-orange-700 underline hover:text-orange-800"
+                >
+                  birthday prayers
+                </Link>{" "}
+                with loved ones of faith.
               </p>
             </div>
             <div className="rounded-xl border border-stone-200 bg-white p-4">
@@ -402,7 +409,14 @@ export default function HomePage() {
             <div className="rounded-xl border border-stone-200 bg-white p-4">
               <p className="font-bold text-stone-900">3. Pick the Right Format</p>
               <p className="mt-1 text-xs leading-relaxed text-stone-600">
-                Use 1-sentence wishes for WhatsApp/SMS, a cartoon animal PNG card for family, or a{" "}
+                Use 1-sentence wishes for WhatsApp/SMS, a heartfelt{" "}
+                <Link
+                  href="/birthday-prayer"
+                  className="font-semibold text-orange-700 underline hover:text-orange-800"
+                >
+                  birthday prayer
+                </Link>{" "}
+                for spiritual milestones, a cartoon animal PNG card for family, or a{" "}
                 <Link href="/surprise" className="font-semibold text-rose-700 underline">
                   12-Box Gift Wall
                 </Link>{" "}
